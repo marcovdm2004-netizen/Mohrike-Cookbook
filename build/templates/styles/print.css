@@ -1,0 +1,436 @@
+/* print.css — PDF-only styling for the printable cookbook.
+   Paired with tokens.css. Page size is injected by build_pdf.py so it stays
+   configurable; everything else (margins, page numbers, layout) lives here. */
+
+/* ---- Fonts (bundled, so the build is reproducible offline) ---------- */
+@font-face { font-family: 'Playfair Display'; font-weight: 400; font-style: normal;
+  src: url('fonts/PlayfairDisplay-400.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display'; font-weight: 700; font-style: normal;
+  src: url('fonts/PlayfairDisplay-700.woff2') format('woff2'); }
+@font-face { font-family: 'Lora'; font-weight: 400; font-style: normal;
+  src: url('fonts/Lora-400.woff2') format('woff2'); }
+@font-face { font-family: 'Lora'; font-weight: 400; font-style: italic;
+  src: url('fonts/Lora-400-italic.woff2') format('woff2'); }
+@font-face { font-family: 'Lora'; font-weight: 600; font-style: normal;
+  src: url('fonts/Lora-600.woff2') format('woff2'); }
+@font-face { font-family: 'Caveat'; font-weight: 400; font-style: normal;
+  src: url('fonts/Caveat-400.woff2') format('woff2'); }
+@font-face { font-family: 'Caveat'; font-weight: 700; font-style: normal;
+  src: url('fonts/Caveat-700.woff2') format('woff2'); }
+
+/* ---- Page geometry -------------------------------------------------- */
+@page {
+  margin: 13mm 13mm 14mm;
+  background: var(--paper);
+  @bottom-center {
+    content: counter(page);
+    font-family: 'Lora', serif;
+    font-size: 8pt;
+    color: #6B5D4C;
+  }
+}
+@page cover { margin: 0; background: var(--paper); @bottom-center { content: none; } }
+@page :blank { @bottom-center { content: none; } }
+
+* { box-sizing: border-box; }
+
+/* The root background paints the whole sheet, margins included. */
+html { background: var(--paper); }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.45;
+  font-size: 10pt;
+}
+
+h1, h2, h3 { margin: 0; }
+
+/* ==== COVER =========================================================== */
+.cover {
+  page: cover;
+  min-height: 209mm;
+  background: var(--paper);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.cover-frame {
+  border: 1.5pt solid var(--terracotta);
+  outline: 0.75pt solid var(--terracotta);
+  outline-offset: 3pt;
+  margin: 11mm;
+  padding: 14mm 10mm;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 183mm;
+}
+.cover-eyebrow {
+  font-family: var(--font-body);
+  font-size: 10.5pt;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin: 0;
+}
+.cover-hername {
+  font-family: var(--font-hand);
+  font-size: 62pt;
+  font-weight: 700;
+  color: var(--terracotta);
+  line-height: 1;
+  margin: 6mm 0 4mm;
+}
+.cover-sprig { width: 40mm; height: auto; color: var(--tan); margin: 1mm 0; }
+.cover-title {
+  font-family: var(--font-display);
+  font-size: 29pt;
+  font-weight: 700;
+  margin: 5mm 0 0;
+}
+.cover-rule {
+  width: 24mm;
+  border: none;
+  border-top: 1pt solid var(--tan);
+  margin: 6mm 0;
+}
+.cover-author {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 11pt;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+/* ==== FRONT MATTER ==================================================== */
+.frontmatter { break-before: page; }
+
+.dedication {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 178mm;
+  text-align: center;
+  padding: 0 6mm;
+}
+.dedication h1 {
+  font-family: var(--font-hand);
+  font-size: 36pt;
+  color: var(--terracotta);
+  font-weight: 700;
+  margin: 0 0 8mm;
+}
+.dedication p {
+  font-size: 12pt;
+  line-height: 1.7;
+  margin: 0 auto 5mm;
+  max-width: 105mm;
+}
+.dedication em { color: var(--ink-soft); font-size: 10pt; }
+
+.intro h1 {
+  font-family: var(--font-display);
+  font-size: 23pt;
+  font-weight: 700;
+  color: var(--terracotta);
+  margin: 0 0 6mm;
+  text-align: center;
+}
+.intro h2 {
+  font-family: var(--font-display);
+  font-size: 13pt;
+  color: var(--terracotta-dark);
+  margin: 6mm 0 2mm;
+}
+.intro p { margin: 0 0 3mm; font-size: 10.5pt; }
+.intro ul { margin: 0 0 3mm; padding-left: 5mm; }
+.intro li { margin: 0 0 2mm; font-size: 10.5pt; line-height: 1.5; }
+.intro strong { color: var(--terracotta-dark); }
+
+/* ==== TABLE OF CONTENTS =============================================== */
+.toc { break-before: page; }
+.toc h1 {
+  font-family: var(--font-display);
+  font-size: 23pt;
+  font-weight: 700;
+  color: var(--terracotta);
+  margin: 0 0 6mm;
+  text-align: center;
+}
+.toc-section { margin-bottom: 4mm; }
+.toc-section-head {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 12.5pt;
+  font-weight: 700;
+  color: var(--terracotta);
+  border-bottom: 0.75pt solid var(--line);
+  padding-bottom: 1mm;
+  margin-bottom: 1.5mm;
+  text-decoration: none;
+}
+.toc ul { list-style: none; margin: 0; padding: 0; }
+.toc-entry { margin: 0; font-size: 9.5pt; }
+.toc-entry a {
+  display: flex;
+  align-items: baseline;
+  text-decoration: none;
+  color: var(--ink);
+  padding: 0.6mm 0;
+}
+.toc-name { white-space: nowrap; }
+.toc-leader {
+  flex: 1;
+  margin: 0 1.5mm;
+  border-bottom: 0.5pt dotted var(--line);
+  transform: translateY(-1pt);
+}
+.toc-entry a::after {
+  content: target-counter(attr(href), page);
+  font-family: var(--font-display);
+  color: var(--ink-soft);
+}
+
+/* ==== SECTION DIVIDERS ================================================ */
+.section-divider {
+  break-before: page;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 178mm;
+}
+.divider-eyebrow {
+  font-family: var(--font-body);
+  font-size: 10pt;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--sage-dark);
+  margin: 0;
+}
+.section-divider h1 {
+  font-family: var(--font-display);
+  font-size: 30pt;
+  font-weight: 700;
+  color: var(--terracotta);
+  margin: 4mm 0 5mm;
+  max-width: 105mm;
+}
+.divider-blurb {
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 12pt;
+  color: var(--ink-soft);
+  max-width: 92mm;
+  line-height: 1.6;
+  margin: 0;
+}
+.divider-sprig { width: 32mm; height: auto; color: var(--sage); margin-top: 8mm; }
+
+/* ==== RECIPE PAGE ===================================================== */
+.recipe-page { break-before: page; }
+
+.recipe-head { margin-bottom: 3mm; }
+.recipe-title {
+  font-family: var(--font-display);
+  font-size: 19pt;
+  font-weight: 700;
+  color: var(--terracotta);
+  line-height: 1.1;
+  margin-bottom: 1mm;
+}
+.recipe-summary {
+  font-style: italic;
+  font-size: 9pt;
+  color: var(--ink-soft);
+  line-height: 1.35;
+  margin: 0 0 2.5mm;
+}
+.recipe-photo {
+  width: 100%;
+  height: 44mm;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin: 0 0 2.5mm;
+}
+.recipe-meta {
+  list-style: none;
+  display: flex;
+  gap: 7mm;
+  margin: 0;
+  padding: 1.8mm 0;
+  border-top: 0.75pt solid var(--line);
+  border-bottom: 0.75pt solid var(--line);
+}
+.recipe-meta li { display: flex; flex-direction: column; }
+.meta-label {
+  font-size: 6.5pt;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--sage-dark);
+}
+.meta-value {
+  font-family: var(--font-display);
+  font-size: 11pt;
+  color: var(--ink);
+}
+
+/* Two columns via float so a slightly long recipe fragments gracefully. */
+.recipe-body { margin-top: 3mm; }
+.recipe-body::after { content: ""; display: block; clear: both; }
+.recipe-ingredients { float: left; width: 38mm; }
+.recipe-instructions { margin-left: 45mm; }
+
+.block-title {
+  font-family: var(--font-display);
+  font-size: 11pt;
+  color: var(--terracotta-dark);
+  margin-bottom: 1.5mm;
+}
+
+.recipe-ingredients ul { list-style: none; margin: 0; padding: 0; }
+.recipe-ingredients li {
+  font-size: 8pt;
+  line-height: 1.3;
+  padding: 0.9mm 0;
+  border-bottom: 0.5pt dotted var(--line);
+}
+.ing-qty {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--terracotta);
+  margin-right: 1.5mm;
+  white-space: nowrap;
+}
+
+.recipe-instructions ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.recipe-instructions li {
+  position: relative;
+  font-size: 8.5pt;
+  line-height: 1.32;
+  padding: 0 0 1.4mm 6.5mm;
+  counter-increment: step;
+}
+.recipe-instructions li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 4.6mm;
+  height: 4.6mm;
+  font-family: var(--font-display);
+  font-size: 7.5pt;
+  font-weight: 700;
+  color: var(--paper);
+  background: var(--terracotta);
+  border-radius: 50%;
+  text-align: center;
+  line-height: 4.6mm;
+}
+
+/* ---- Note from Marco (sticky-note styling) ------------------------- */
+.marco-note {
+  clear: both;
+  background: var(--note-bg);
+  border: 0.75pt solid var(--note-border);
+  border-radius: 2pt;
+  padding: 2.6mm 4mm 3mm;
+  margin: 3mm 5mm 0;
+  transform: rotate(-1.5deg);
+  box-shadow: 1.5pt 2pt 0 rgba(42, 33, 24, 0.07);
+}
+.marco-note-label {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 6.5pt;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--sage-dark);
+  margin-bottom: 0.5mm;
+}
+.marco-note p {
+  font-family: var(--font-hand);
+  font-size: 14pt;
+  line-height: 1.15;
+  color: var(--sage-dark);
+  margin: 0;
+}
+
+/* ---- Nutrition strip ----------------------------------------------- */
+.recipe-nutrition {
+  clear: both;
+  margin-top: 3.5mm;
+  border: 0.75pt solid var(--tan);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.nutrition-title {
+  display: block;
+  background: var(--tan-soft);
+  font-size: 6.5pt;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--terracotta-dark);
+  text-align: center;
+  padding: 1.2mm 0;
+}
+.recipe-nutrition ul { list-style: none; display: flex; margin: 0; padding: 0; }
+.recipe-nutrition li {
+  flex: 1;
+  text-align: center;
+  padding: 2mm 1mm;
+  border-right: 0.5pt solid var(--tan-soft);
+}
+.recipe-nutrition li:last-child { border-right: none; }
+.recipe-nutrition strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 11.5pt;
+  color: var(--terracotta);
+}
+.recipe-nutrition span {
+  font-size: 6pt;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+/* ==== BLANK "ADD YOUR OWN RECIPE" PAGES =============================== */
+.blank-recipe { break-before: page; }
+.blank-recipe .blank-title {
+  font-family: var(--font-display);
+  font-size: 13pt;
+  color: var(--tan);
+  border-bottom: 1pt solid var(--line);
+  padding-bottom: 7mm;
+  margin-bottom: 6mm;
+}
+.blank-recipe .blank-heading {
+  font-family: var(--font-display);
+  font-size: 11pt;
+  color: var(--terracotta-dark);
+  margin-bottom: 3mm;
+}
+.blank-line { border-bottom: 0.5pt solid var(--line); height: 9mm; }
+.blank-cols::after { content: ""; display: block; clear: both; }
+.blank-recipe .blank-ingredients { float: left; width: 42mm; }
+.blank-recipe .blank-method { margin-left: 50mm; }
+.blank-note {
+  clear: both;
+  font-family: var(--font-hand);
+  font-size: 14pt;
+  color: var(--tan);
+  margin-top: 8mm;
+}

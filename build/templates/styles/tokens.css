@@ -1,0 +1,35 @@
+/* tokens.css — design tokens shared by the PDF and the randomizer.
+   Change a value here and both outputs move together. */
+
+:root {
+  /* ---- Palette ---------------------------------------------------- */
+  --paper:           #FBF6EE;  /* warm cream background            */
+  --card:            #FFFCF4;  /* slightly lifted card surface     */
+  --ink:             #2A2118;  /* deep brown-black, primary text   */
+  --ink-soft:        #6B5D4C;  /* muted brown, secondary text      */
+  --terracotta:      #B5462E;  /* headers, dividers, accents       */
+  --terracotta-dark: #93331F;  /* deeper terracotta for contrast   */
+  --sage:            #6B8E4E;  /* callouts, "notes from Marco"     */
+  --sage-dark:       #4E6B38;  /* deeper sage for note text        */
+  --tan:             #D4A574;  /* secondary warm accent            */
+  --tan-soft:        #EBDDC4;  /* light tan fill                   */
+  --note-bg:         #E7EEDA;  /* sage-tinted sticky-note paper    */
+  --note-border:     #C3D2A8;  /* sticky-note edge                 */
+  --line:            #E3D9C6;  /* hairlines and rules              */
+
+  /* ---- Type families --------------------------------------------- */
+  --font-display: 'Playfair Display', 'Hoefler Text', Georgia, serif;
+  --font-body:    'Lora', Georgia, 'Times New Roman', serif;
+  --font-hand:    'Caveat', 'Bradley Hand', 'Segoe Print', cursive;
+
+  /* ---- Spacing scale --------------------------------------------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --radius: 10px;
+}

@@ -1,0 +1,284 @@
+{#- randomizer.html.j2 — shell for the single-file interactive randomizer.
+    build_html.py injects the recipe data, the pre-rendered recipe cards and
+    the CSS, then writes the result to randomizer.html at the repo root. -#}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FBF6EE">
+<title>{{ config.book_title }}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+<style>
+{{ tokens_css|safe }}
+{{ screen_css|safe }}
+</style>
+</head>
+<body>
+<div id="app">
+  <header class="app-header" id="appHeader">
+    <button class="back-btn" id="backBtn" type="button">&lsaquo; Back</button>
+    <div class="app-title" id="appTitle">{{ config.book_title }}</div>
+    <div class="spacer"></div>
+  </header>
+  <main id="view"></main>
+  <footer class="app-footer">
+    Every nutrition value is a careful estimate.<br>
+    Made with love, for [HER NAME].
+  </footer>
+</div>
+
+<script>
+const RECIPES = {{ recipes_json|safe }};
+const CARDS = {{ cards_json|safe }};
+const SECTIONS = {{ sections_json|safe }};
+const CONFIG = {{ config_json|safe }};
+</script>
+
+<script>
+{% raw %}
+(function () {
+  "use strict";
+
+  const view = document.getElementById("view");
+  const header = document.getElementById("appHeader");
+  const QUICK_MAX = CONFIG.quick_minutes || 15;
+  const MEALS = [
+    ["breakfast", "Breakfast"],
+    ["lunch", "Lunch"],
+    ["dinner", "Dinner"],
+    ["snack", "Snack"],
+    ["dessert", "Dessert"]
+  ];
+
+  let stack = [];
+  let quickOn = sessionStorage.getItem("quickOn") === "1";
+
+  // ---- helpers --------------------------------------------------------
+  function esc(s) {
+    return String(s).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+  function byId(id) { return RECIPES.find(function (r) { return r.id === id; }); }
+  function totalTime(r) { return (r.prep_minutes || 0) + (r.cook_minutes || 0); }
+  function isQuick(r) { return totalTime(r) <= QUICK_MAX; }
+  function pool() { return quickOn ? RECIPES.filter(isQuick) : RECIPES.slice(); }
+
+  // ---- "don't repeat the last 3 picks" --------------------------------
+  function recent() {
+    try { return JSON.parse(sessionStorage.getItem("recent") || "[]"); }
+    catch (e) { return []; }
+  }
+  function remember(id) {
+    let r = recent().filter(function (x) { return x !== id; });
+    r.unshift(id);
+    sessionStorage.setItem("recent", JSON.stringify(r.slice(0, 3)));
+  }
+  function pickRandom(list) {
+    if (!list.length) return null;
+    const recents = recent();
+    let pickFrom = list.filter(function (r) { return recents.indexOf(r.id) === -1; });
+    if (!pickFrom.length) pickFrom = list.slice();
+    const chosen = pickFrom[Math.floor(Math.random() * pickFrom.length)];
+    remember(chosen.id);
+    return chosen;
+  }
+
+  // ---- navigation -----------------------------------------------------
+  function go(state) { stack.push(state); render(); }
+  function back() { if (stack.length > 1) { stack.pop(); render(); } }
+  function home() { stack = [{ view: "home" }]; render(); }
+
+  function render() {
+    const state = stack[stack.length - 1] || { view: "home" };
+    header.classList.toggle("can-go-back", stack.length > 1);
+    if (state.view === "browse") renderBrowse(state);
+    else if (state.view === "recipe") renderRecipe(state.id);
+    else if (state.view === "search") renderSearch(state);
+    else renderHome();
+    window.scrollTo(0, 0);
+  }
+
+  // ---- filtering ------------------------------------------------------
+  function recipesFor(state) {
+    let list;
+    if (state.kind === "section") {
+      list = RECIPES.filter(function (r) { return r.section === state.key; });
+    } else if (state.kind === "meal") {
+      list = RECIPES.filter(function (r) { return r.meal_type.indexOf(state.key) !== -1; });
+    } else {
+      list = RECIPES.slice();
+    }
+    if (quickOn) list = list.filter(isQuick);
+    return list;
+  }
+  function searchMatch(r, q) {
+    if (r.title.toLowerCase().indexOf(q) !== -1) return true;
+    if ((r.summary || "").toLowerCase().indexOf(q) !== -1) return true;
+    if (r.tags.some(function (t) { return t.toLowerCase().indexOf(q) !== -1; })) return true;
+    if (r.ingredients.some(function (i) { return i.item.toLowerCase().indexOf(q) !== -1; })) return true;
+    return false;
+  }
+
+  // ---- shared list markup --------------------------------------------
+  function listMarkup(list) {
+    if (!list.length) {
+      return '<p class="empty">Nothing here yet — try turning the Quick filter off.</p>';
+    }
+    return '<div class="recipe-list">' + list.map(function (r) {
+      return '<button class="list-item" type="button" data-id="' + r.id + '">' +
+        '<span class="li-title">' + esc(r.title) + '</span>' +
+        '<span class="li-meta"><span class="li-kcal">' +
+        r.nutrition_per_serving.kcal + ' kcal</span> &middot; ' +
+        totalTime(r) + ' min</span></button>';
+    }).join("") + '</div>';
+  }
+  function wireList(root) {
+    root.querySelectorAll(".list-item").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        go({ view: "recipe", id: btn.getAttribute("data-id") });
+      });
+    });
+  }
+
+  // ---- HOME -----------------------------------------------------------
+  function renderHome() {
+    const counts = {};
+    SECTIONS.forEach(function (s) {
+      counts[s.key] = RECIPES.filter(function (r) { return r.section === s.key; }).length;
+    });
+
+    let h = '';
+    h += '<p class="home-tagline">What are we cooking today, [HER NAME]?</p>';
+    h += '<button class="surprise-btn" id="surprise" type="button">Surprise me' +
+         '<small>a random recipe from the whole book</small></button>';
+    h += '<button class="quick-toggle" id="quickToggle" type="button" aria-pressed="' +
+         quickOn + '"><span class="dot"></span>Quick only &mdash; ' +
+         QUICK_MAX + ' minutes or less</button>';
+
+    h += '<p class="eyebrow">Browse by chapter</p><div class="section-grid">';
+    SECTIONS.forEach(function (s) {
+      h += '<button class="section-btn" type="button" data-section="' + s.key + '">' +
+        '<span class="section-name">' + esc(s.name) + '</span>' +
+        '<span class="section-count">' + counts[s.key] + ' recipes</span></button>';
+    });
+    h += '</div>';
+
+    h += '<p class="eyebrow">By meal</p><div class="meal-row">';
+    MEALS.forEach(function (m) {
+      h += '<button class="meal-chip" type="button" data-meal="' + m[0] + '">' +
+        m[1] + '</button>';
+    });
+    h += '</div>';
+
+    h += '<div class="search-box"><input id="homeSearch" type="search" readonly ' +
+         'placeholder="Search recipes, ingredients, tags…"></div>';
+    view.innerHTML = h;
+
+    document.getElementById("surprise").addEventListener("click", function () {
+      const r = pickRandom(pool());
+      if (r) go({ view: "recipe", id: r.id });
+    });
+    document.getElementById("quickToggle").addEventListener("click", function () {
+      quickOn = !quickOn;
+      sessionStorage.setItem("quickOn", quickOn ? "1" : "0");
+      renderHome();
+    });
+    view.querySelectorAll(".section-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const key = btn.getAttribute("data-section");
+        const sec = SECTIONS.find(function (s) { return s.key === key; });
+        go({ view: "browse", kind: "section", key: key, name: sec.name });
+      });
+    });
+    view.querySelectorAll(".meal-chip").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const key = btn.getAttribute("data-meal");
+        const label = MEALS.find(function (m) { return m[0] === key; })[1];
+        go({ view: "browse", kind: "meal", key: key, name: label });
+      });
+    });
+    document.getElementById("homeSearch").addEventListener("focus", function () {
+      go({ view: "search", query: "" });
+    });
+  }
+
+  // ---- BROWSE ---------------------------------------------------------
+  function renderBrowse(state) {
+    const list = recipesFor(state);
+    let h = '<div class="view-head"><h2>' + esc(state.name) + '</h2>' +
+      '<span class="count">' + list.length + ' recipe' +
+      (list.length === 1 ? '' : 's') +
+      (quickOn ? ' &middot; quick only' : '') + '</span></div>';
+    h += listMarkup(list);
+    view.innerHTML = h;
+    wireList(view);
+  }
+
+  // ---- RECIPE ---------------------------------------------------------
+  function renderRecipe(id) {
+    const r = byId(id);
+    if (!r) { home(); return; }
+    let h = '<div class="recipe-view">' + CARDS[id];
+    if (r.tags && r.tags.length) {
+      h += '<div class="recipe-tags">' + r.tags.map(function (t) {
+        return '<span>' + esc(t) + '</span>';
+      }).join("") + '</div>';
+    }
+    h += '<div class="recipe-actions">' +
+      '<button class="btn-primary" id="randAgain" type="button">Random again</button>' +
+      '<button class="btn-ghost" id="allRecipes" type="button">All recipes</button>' +
+      '</div></div>';
+    view.innerHTML = h;
+
+    document.getElementById("randAgain").addEventListener("click", function () {
+      const next = pickRandom(pool());
+      if (next) go({ view: "recipe", id: next.id });
+    });
+    document.getElementById("allRecipes").addEventListener("click", function () {
+      go({ view: "browse", kind: "all", name: "All Recipes" });
+    });
+  }
+
+  // ---- SEARCH ---------------------------------------------------------
+  function renderSearch(state) {
+    view.innerHTML =
+      '<div class="search-box"><input id="searchInput" type="search" ' +
+      'placeholder="Search recipes, ingredients, tags…"></div>' +
+      '<div id="searchResults"></div>';
+    const input = document.getElementById("searchInput");
+    const results = document.getElementById("searchResults");
+    input.value = state.query || "";
+
+    function update() {
+      state.query = input.value;
+      const q = input.value.trim().toLowerCase();
+      if (!q) {
+        results.innerHTML = '<p class="empty">Type to search all ' +
+          RECIPES.length + ' recipes — by name, tag or ingredient.</p>';
+        return;
+      }
+      let list = RECIPES.filter(function (r) { return searchMatch(r, q); });
+      if (quickOn) list = list.filter(isQuick);
+      results.innerHTML =
+        '<p class="count" style="margin:0 0 12px">' + list.length + ' match' +
+        (list.length === 1 ? '' : 'es') + '</p>' + listMarkup(list);
+      wireList(results);
+    }
+    input.addEventListener("input", update);
+    update();
+    input.focus();
+  }
+
+  // ---- boot -----------------------------------------------------------
+  document.getElementById("backBtn").addEventListener("click", back);
+  document.getElementById("appTitle").addEventListener("click", home);
+  home();
+})();
+{% endraw %}
+</script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+{#- recipe_card.html.j2 — one recipe, rendered identically into the PDF
+    (build_pdf.py) and the randomizer (build_html.py). Expects `r`. -#}
+<article class="recipe-card">
+  <header class="recipe-head">
+    <h2 class="recipe-title">{{ r.title }}</h2>
+    {% if r.summary %}<p class="recipe-summary">{{ r.summary }}</p>{% endif %}
+    {% if r.image %}<img class="recipe-photo" src="{{ r.image }}" alt="{{ r.title }}">{% endif %}
+    <ul class="recipe-meta">
+      <li><span class="meta-label">Serves</span><span class="meta-value">{{ r.servings }}</span></li>
+      <li><span class="meta-label">Prep</span><span class="meta-value">{{ r.prep_minutes }} min</span></li>
+      <li><span class="meta-label">Cook</span><span class="meta-value">{{ r.cook_minutes }} min</span></li>
+    </ul>
+  </header>
+
+  <div class="recipe-body two-col">
+    <section class="recipe-ingredients">
+      <h3 class="block-title">Ingredients</h3>
+      <ul>
+        {%- for ing in r.ingredients %}
+        <li><span class="ing-qty">{{ ing.qty }}{% if ing.unit %}&nbsp;{{ ing.unit }}{% endif %}</span>{{ ing.item }}</li>
+        {%- endfor %}
+      </ul>
+    </section>
+    <section class="recipe-instructions">
+      <h3 class="block-title">Method</h3>
+      <ol>
+        {%- for step in r.instructions %}
+        <li>{{ step }}</li>
+        {%- endfor %}
+      </ol>
+    </section>
+  </div>
+
+  {% if r.marco_note %}
+  <aside class="marco-note">
+    <span class="marco-note-label">A note from Marco</span>
+    <p>{{ r.marco_note }}</p>
+  </aside>
+  {% endif %}
+
+  <footer class="recipe-nutrition">
+    <span class="nutrition-title">Per serving &middot; estimated</span>
+    <ul>
+      <li><strong>{{ r.nutrition_per_serving.kcal }}</strong><span>kcal</span></li>
+      <li><strong>{{ r.nutrition_per_serving.protein_g }}g</strong><span>protein</span></li>
+      <li><strong>{{ r.nutrition_per_serving.carbs_g }}g</strong><span>carbs</span></li>
+      <li><strong>{{ r.nutrition_per_serving.fat_g }}g</strong><span>fat</span></li>
+      <li><strong>{{ r.nutrition_per_serving.fibre_g }}g</strong><span>fibre</span></li>
+      <li><strong>{{ r.nutrition_per_serving.sugar_g }}g</strong><span>sugar</span></li>
+    </ul>
+  </footer>
+</article>

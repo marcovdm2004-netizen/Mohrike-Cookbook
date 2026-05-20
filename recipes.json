@@ -1,0 +1,4850 @@
+[
+  {
+    "id": "lean-bobotie",
+    "title": "Lean Bobotie",
+    "section": "sa_classics",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "south-african",
+      "high-protein"
+    ],
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 45,
+    "summary": "The classic Cape Malay spiced mince bake, lightened with lean beef and a creamy egg topping that still smells like Sunday lunch.",
+    "ingredients": [
+      {
+        "qty": "500",
+        "unit": "g",
+        "item": "lean beef mince (5% fat)"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "large onion, finely diced"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "mild curry powder"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "ground turmeric"
+      },
+      {
+        "qty": "1",
+        "unit": "slice",
+        "item": "wholewheat bread, soaked in milk"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "apricot jam"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "sultanas"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "white wine vinegar"
+      },
+      {
+        "qty": "3",
+        "unit": "",
+        "item": "large eggs"
+      },
+      {
+        "qty": "150",
+        "unit": "ml",
+        "item": "low-fat milk"
+      },
+      {
+        "qty": "4",
+        "unit": "",
+        "item": "fresh bay leaves"
+      }
+    ],
+    "instructions": [
+      "Preheat the oven to 180C and lightly grease a medium ovenproof dish.",
+      "Soften the onion and garlic in a non-stick pan over medium heat, then stir in the curry powder and turmeric and cook for one minute until fragrant.",
+      "Add the mince and brown it well, breaking up any lumps, then drain off any excess fat.",
+      "Squeeze most of the milk from the soaked bread and mix the bread into the mince along with the apricot jam, sultanas and vinegar; season with salt and pepper.",
+      "Press the mince mixture evenly into the dish and smooth the top.",
+      "Whisk the eggs with the milk and a pinch of salt, then pour over the mince and tuck the bay leaves into the surface.",
+      "Bake for 35 to 40 minutes until the custard is just set and lightly golden, then rest for 5 minutes before serving with yellow rice."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 365,
+      "protein_g": 34,
+      "carbs_g": 24,
+      "fat_g": 14,
+      "fibre_g": 3,
+      "sugar_g": 14
+    },
+    "marco_note": "Don't skip the bay leaves on top, [HER NAME] - they make the whole kitchen smell like home.",
+    "image": null
+  },
+  {
+    "id": "cape-malay-chicken-curry",
+    "title": "Cape Malay Chicken Curry",
+    "section": "sa_classics",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "south-african",
+      "high-protein"
+    ],
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 45,
+    "summary": "A gently spiced, fragrant chicken curry with a hint of sweetness, slow-simmered the Cape Malay way without piling on the oil.",
+    "ingredients": [
+      {
+        "qty": "700",
+        "unit": "g",
+        "item": "skinless chicken thigh fillets, halved"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "onions, sliced"
+      },
+      {
+        "qty": "3",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "fresh ginger, grated"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "mild Cape Malay curry powder"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "cinnamon stick"
+      },
+      {
+        "qty": "400",
+        "unit": "g",
+        "item": "tinned chopped tomatoes"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "potatoes, cubed"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "apricot jam"
+      },
+      {
+        "qty": "250",
+        "unit": "ml",
+        "item": "chicken stock"
+      },
+      {
+        "qty": "1",
+        "unit": "handful",
+        "item": "fresh coriander, chopped"
+      }
+    ],
+    "instructions": [
+      "Heat the olive oil in a heavy pot and gently fry the onions over medium heat until soft and golden, about 8 minutes.",
+      "Stir in the garlic, ginger, curry powder and cinnamon stick and cook for one minute until aromatic.",
+      "Add the chicken pieces and turn them to coat in the spices, browning lightly for a few minutes.",
+      "Pour in the tomatoes, stock and apricot jam, then add the potatoes and bring to a gentle simmer.",
+      "Cover and cook for 30 to 35 minutes, stirring occasionally, until the chicken is tender and the potatoes are soft.",
+      "Uncover and simmer for a final 5 minutes to thicken the sauce, then season to taste with salt and pepper.",
+      "Remove the cinnamon stick, scatter with fresh coriander and serve with basmati rice or roti."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 410,
+      "protein_g": 39,
+      "carbs_g": 28,
+      "fat_g": 15,
+      "fibre_g": 4,
+      "sugar_g": 11
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "chakalaka",
+    "title": "Chakalaka",
+    "section": "sa_classics",
+    "meal_type": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "south-african",
+      "high-protein"
+    ],
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 25,
+    "summary": "The bright, spicy vegetable and bean relish that turns up at every braai - smoky, a little fiery, and packed with fibre.",
+    "ingredients": [
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "sunflower oil"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "onion, finely chopped"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "fresh ginger, grated"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "green chilli, finely chopped"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "mild curry powder"
+      },
+      {
+        "qty": "3",
+        "unit": "",
+        "item": "large carrots, coarsely grated"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "red pepper, diced"
+      },
+      {
+        "qty": "400",
+        "unit": "g",
+        "item": "tinned chopped tomatoes"
+      },
+      {
+        "qty": "400",
+        "unit": "g",
+        "item": "tinned baked beans in tomato sauce"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "smoked paprika"
+      }
+    ],
+    "instructions": [
+      "Heat the oil in a wide pan and fry the onion over medium heat until soft and translucent.",
+      "Add the garlic, ginger, chilli, curry powder and smoked paprika and stir for one minute until fragrant.",
+      "Stir in the grated carrots and diced red pepper and cook for about 5 minutes until they begin to soften.",
+      "Pour in the chopped tomatoes and simmer uncovered for 10 minutes, stirring now and then, until thickened.",
+      "Fold in the baked beans and warm through gently for 5 minutes, taking care not to break them up too much.",
+      "Season with salt and pepper and serve warm or at room temperature alongside braaied meat or pap."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 195,
+      "protein_g": 8,
+      "carbs_g": 30,
+      "fat_g": 5,
+      "fibre_g": 9,
+      "sugar_g": 14
+    },
+    "marco_note": "Make a double batch - it tastes even better the next day, straight from the fridge when nobody is looking.",
+    "image": null
+  },
+  {
+    "id": "lentil-bunny-chow",
+    "title": "Lentil Bunny Chow",
+    "section": "sa_classics",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "south-african",
+      "high-protein"
+    ],
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 40,
+    "summary": "A Durban street-food favourite reimagined with hearty lentils, served in a hollowed loaf for a vegetarian curry with real backbone.",
+    "ingredients": [
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "sunflower oil"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "onion, finely chopped"
+      },
+      {
+        "qty": "3",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "fresh ginger, grated"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "Durban-style hot curry powder"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "ground cumin"
+      },
+      {
+        "qty": "300",
+        "unit": "g",
+        "item": "dried brown lentils, rinsed"
+      },
+      {
+        "qty": "400",
+        "unit": "g",
+        "item": "tinned chopped tomatoes"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "potatoes, cubed"
+      },
+      {
+        "qty": "750",
+        "unit": "ml",
+        "item": "vegetable stock"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "small white loaves, unsliced"
+      },
+      {
+        "qty": "1",
+        "unit": "handful",
+        "item": "fresh coriander, chopped"
+      }
+    ],
+    "instructions": [
+      "Heat the oil in a large pot and fry the onion until soft, then add the garlic, ginger, curry powder and cumin and stir for one minute.",
+      "Add the lentils, potatoes, chopped tomatoes and vegetable stock and bring to the boil.",
+      "Reduce the heat, cover and simmer for 30 to 35 minutes, stirring occasionally, until the lentils and potatoes are tender.",
+      "Uncover and simmer for a few more minutes until the curry is thick and spoonable, then season with salt to taste.",
+      "Cut each loaf in half and pull out the soft centre to create a hollow, keeping the bread plug to one side.",
+      "Spoon the hot lentil curry into each bread hollow, top with the bread plug and scatter with fresh coriander before serving."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 470,
+      "protein_g": 22,
+      "carbs_g": 80,
+      "fat_g": 7,
+      "fibre_g": 14,
+      "sugar_g": 8
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "chicken-sosaties",
+    "title": "Chicken Sosaties with Apricot Glaze",
+    "section": "sa_classics",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "south-african",
+      "high-protein"
+    ],
+    "servings": 4,
+    "prep_minutes": 25,
+    "cook_minutes": 20,
+    "summary": "Cape Malay marinated chicken skewers threaded with onion and dried apricots, finished with a sticky-sweet apricot glaze.",
+    "ingredients": [
+      {
+        "qty": "700",
+        "unit": "g",
+        "item": "skinless chicken breast, cubed"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "onion, grated"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "mild curry powder"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "ground turmeric"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "white wine vinegar"
+      },
+      {
+        "qty": "3",
+        "unit": "tbsp",
+        "item": "apricot jam"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "12",
+        "unit": "",
+        "item": "dried apricots"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "large red onion, cut into wedges"
+      },
+      {
+        "qty": "8",
+        "unit": "",
+        "item": "wooden or metal skewers"
+      }
+    ],
+    "instructions": [
+      "If using wooden skewers, soak them in water for 30 minutes to stop them charring.",
+      "Mix the grated onion, garlic, curry powder, turmeric, vinegar, olive oil and one tablespoon of the apricot jam in a bowl.",
+      "Add the chicken cubes, coat well, cover and marinate in the fridge for at least 30 minutes or overnight.",
+      "Thread the chicken onto the skewers, alternating with dried apricots and red onion wedges.",
+      "Warm the remaining apricot jam with a splash of water in a small pan to make a loose glaze.",
+      "Grill the sosaties on a hot braai or griddle pan for about 8 to 10 minutes, turning often, until the chicken is cooked through.",
+      "Brush generously with the apricot glaze in the final minutes of cooking and serve with a crisp salad."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 320,
+      "protein_g": 40,
+      "carbs_g": 24,
+      "fat_g": 7,
+      "fibre_g": 3,
+      "sugar_g": 19
+    },
+    "marco_note": "Soak the skewers properly or they will burn - I learned that the hard way at our first braai together.",
+    "image": null
+  },
+  {
+    "id": "veggie-potjie",
+    "title": "Veggie Potjie",
+    "section": "sa_classics",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "south-african",
+      "high-protein"
+    ],
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 60,
+    "summary": "A slow-layered three-legged-pot stew of beans and vegetables, never stirred, so every layer keeps its own texture and flavour.",
+    "ingredients": [
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "onions, sliced"
+      },
+      {
+        "qty": "3",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "carrots, thickly sliced"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "potatoes, quartered"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "butternut, peeled and cubed"
+      },
+      {
+        "qty": "400",
+        "unit": "g",
+        "item": "tinned cannellini beans, drained"
+      },
+      {
+        "qty": "200",
+        "unit": "g",
+        "item": "green beans, trimmed"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "mild curry powder"
+      },
+      {
+        "qty": "400",
+        "unit": "g",
+        "item": "tinned chopped tomatoes"
+      },
+      {
+        "qty": "400",
+        "unit": "ml",
+        "item": "vegetable stock"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "bay leaves"
+      }
+    ],
+    "instructions": [
+      "Heat the oil in a heavy potjie or cast-iron pot and gently soften the onions and garlic over medium heat.",
+      "Stir in the curry powder and cook for one minute, then layer the carrots and potatoes on top without stirring.",
+      "Add the butternut, cannellini beans and green beans in further layers, scattering the bay leaves over the top.",
+      "Pour the chopped tomatoes and stock down the side of the pot so the liquid settles at the bottom.",
+      "Cover tightly and let it simmer very gently over low heat for about 1 hour, resisting the urge to stir.",
+      "Check that the vegetables are tender, season with salt and pepper, then fold everything together once just before serving.",
+      "Serve hot with crusty bread or pap to soak up the rich tomato gravy."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 290,
+      "protein_g": 12,
+      "carbs_g": 48,
+      "fat_g": 6,
+      "fibre_g": 12,
+      "sugar_g": 13
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "baked-frikkadels",
+    "title": "Baked Frikkadels with Tomato Sauce",
+    "section": "sa_classics",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "south-african",
+      "high-protein"
+    ],
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 40,
+    "summary": "Traditional South African meatballs baked rather than fried, simmered in a tangy tomato sauce for an honest, comforting weeknight dinner.",
+    "ingredients": [
+      {
+        "qty": "600",
+        "unit": "g",
+        "item": "lean beef mince (5% fat)"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "onion, finely grated"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "egg"
+      },
+      {
+        "qty": "40",
+        "unit": "g",
+        "item": "wholewheat breadcrumbs"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "ground coriander"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "ground nutmeg"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "fresh parsley, chopped"
+      },
+      {
+        "qty": "400",
+        "unit": "g",
+        "item": "tinned chopped tomatoes"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "tomato paste"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "brown sugar"
+      },
+      {
+        "qty": "150",
+        "unit": "ml",
+        "item": "beef stock"
+      }
+    ],
+    "instructions": [
+      "Preheat the oven to 190C and line a baking tray with baking paper.",
+      "Combine the mince, grated onion, garlic, egg, breadcrumbs, coriander, nutmeg and parsley in a bowl and season well.",
+      "Shape the mixture into 16 even meatballs and arrange them on the tray.",
+      "Bake the frikkadels for 15 minutes until lightly browned and firm.",
+      "Meanwhile, simmer the chopped tomatoes, tomato paste, brown sugar and beef stock in a pan for 10 minutes until slightly thickened.",
+      "Transfer the baked frikkadels into the tomato sauce and simmer gently for 12 to 15 minutes until cooked through and coated.",
+      "Season the sauce to taste and serve with pap, rice or mashed potato."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 345,
+      "protein_g": 38,
+      "carbs_g": 14,
+      "fat_g": 15,
+      "fibre_g": 3,
+      "sugar_g": 7
+    },
+    "marco_note": "Roll the frikkadels a little smaller than you think - they cook through better and you get more dunked in the sauce.",
+    "image": null
+  },
+  {
+    "id": "smoor-with-pap",
+    "title": "Smoor with Pap",
+    "section": "sa_classics",
+    "meal_type": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "south-african",
+      "high-protein"
+    ],
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 35,
+    "summary": "A homely Cape tomato-and-onion smoor served over soft maize pap - simple, savoury comfort food at its most authentic.",
+    "ingredients": [
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "onions, sliced"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "6",
+        "unit": "",
+        "item": "ripe tomatoes, chopped"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "mild curry powder"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "brown sugar"
+      },
+      {
+        "qty": "400",
+        "unit": "g",
+        "item": "tinned butter beans, drained"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "green chilli, sliced"
+      },
+      {
+        "qty": "200",
+        "unit": "g",
+        "item": "maize meal"
+      },
+      {
+        "qty": "800",
+        "unit": "ml",
+        "item": "water"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "salt"
+      }
+    ],
+    "instructions": [
+      "For the pap, bring the water and salt to the boil, then rain in the maize meal while whisking to avoid lumps.",
+      "Reduce the heat to low, cover and let the pap steam gently for 25 to 30 minutes, stirring occasionally, until soft and thick.",
+      "Meanwhile, heat the olive oil in a pan and fry the onions until soft and golden.",
+      "Add the garlic, curry powder and chilli and cook for one minute, then stir in the chopped tomatoes and brown sugar.",
+      "Simmer the smoor uncovered for about 15 minutes until the tomatoes break down into a rich, jammy sauce.",
+      "Fold in the butter beans and warm through for a few minutes, then season with salt and pepper.",
+      "Spoon the soft pap onto plates and ladle the warm tomato smoor generously over the top."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 330,
+      "protein_g": 11,
+      "carbs_g": 62,
+      "fat_g": 5,
+      "fibre_g": 9,
+      "sugar_g": 9
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "rooibos-protein-oats",
+    "title": "High-Protein Rooibos Oats",
+    "section": "breakfast",
+    "meal_type": [
+      "breakfast"
+    ],
+    "tags": [
+      "high-protein",
+      "quick",
+      "vegetarian"
+    ],
+    "servings": 2,
+    "prep_minutes": 5,
+    "cook_minutes": 8,
+    "summary": "Creamy rolled oats simmered in fragrant rooibos tea and finished with vanilla protein for a comforting, slow-burning start to the day.",
+    "ingredients": [
+      {
+        "qty": "100",
+        "unit": "g",
+        "item": "rolled oats"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "rooibos tea bags"
+      },
+      {
+        "qty": "400",
+        "unit": "ml",
+        "item": "boiling water"
+      },
+      {
+        "qty": "150",
+        "unit": "ml",
+        "item": "low-fat milk"
+      },
+      {
+        "qty": "40",
+        "unit": "g",
+        "item": "vanilla whey protein powder"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "ground cinnamon"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "honey"
+      },
+      {
+        "qty": "20",
+        "unit": "g",
+        "item": "flaked almonds"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "banana, sliced"
+      }
+    ],
+    "instructions": [
+      "Steep the rooibos tea bags in the boiling water for 5 minutes, then discard the bags.",
+      "Pour the rooibos brew into a small pot, add the oats and cinnamon, and bring to a gentle simmer.",
+      "Cook for 6 to 8 minutes, stirring often, until the oats are soft and the liquid has mostly absorbed.",
+      "Stir the milk into the protein powder until smooth, then fold it through the oats off the heat so the protein does not clump.",
+      "Divide between two bowls and top with sliced banana, flaked almonds and a drizzle of honey."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 412,
+      "protein_g": 28,
+      "carbs_g": 54,
+      "fat_g": 10,
+      "fibre_g": 7,
+      "sugar_g": 20
+    },
+    "marco_note": "Rooibos was the first thing you made me when I came over — figured it belonged in your oats too. Love you.",
+    "image": null
+  },
+  {
+    "id": "banana-cottage-cheese-pancakes",
+    "title": "Banana Cottage Cheese Pancakes",
+    "section": "breakfast",
+    "meal_type": [
+      "breakfast"
+    ],
+    "tags": [
+      "high-protein",
+      "gluten-free",
+      "quick"
+    ],
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 12,
+    "summary": "Light, golden pancakes blended from cottage cheese and oats that taste indulgent while quietly packing in the protein.",
+    "ingredients": [
+      {
+        "qty": "250",
+        "unit": "g",
+        "item": "low-fat cottage cheese"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "ripe bananas"
+      },
+      {
+        "qty": "3",
+        "unit": "",
+        "item": "large eggs"
+      },
+      {
+        "qty": "80",
+        "unit": "g",
+        "item": "rolled oats"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "baking powder"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "vanilla extract"
+      },
+      {
+        "qty": "0.5",
+        "unit": "tsp",
+        "item": "ground cinnamon"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "coconut oil, for the pan"
+      },
+      {
+        "qty": "150",
+        "unit": "g",
+        "item": "fresh berries, to serve"
+      }
+    ],
+    "instructions": [
+      "Blend the cottage cheese, bananas, eggs, oats, baking powder, vanilla and cinnamon until you have a smooth, pourable batter.",
+      "Let the batter rest for 5 minutes so the oats can soften and thicken it slightly.",
+      "Heat a non-stick pan over medium heat and lightly grease it with the coconut oil.",
+      "Pour in roughly 3 tablespoons of batter per pancake and cook for 2 to 3 minutes until bubbles form on the surface.",
+      "Flip carefully and cook for another 1 to 2 minutes until golden and set through.",
+      "Stack the pancakes and serve topped with fresh berries."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 430,
+      "protein_g": 33,
+      "carbs_g": 47,
+      "fat_g": 13,
+      "fibre_g": 6,
+      "sugar_g": 18
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "avo-feta-toast",
+    "title": "Avo-Feta Toast with Poached Egg",
+    "section": "breakfast",
+    "meal_type": [
+      "breakfast"
+    ],
+    "tags": [
+      "high-protein",
+      "quick",
+      "vegetarian"
+    ],
+    "servings": 2,
+    "prep_minutes": 8,
+    "cook_minutes": 6,
+    "summary": "Crushed avocado and salty feta piled onto seeded toast and crowned with a soft poached egg that spills its golden yolk.",
+    "ingredients": [
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "slices seeded wholegrain bread"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "ripe avocado"
+      },
+      {
+        "qty": "50",
+        "unit": "g",
+        "item": "feta cheese, crumbled"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "large eggs"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "white vinegar"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "lemon juice"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "chilli flakes"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "fresh coriander, chopped"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "salt and black pepper"
+      }
+    ],
+    "instructions": [
+      "Bring a small pot of water to a gentle simmer and stir in the vinegar.",
+      "Crack each egg into a cup, then slip them one at a time into the swirling water and poach for 3 minutes for a soft yolk.",
+      "While the eggs cook, toast the bread until crisp and golden.",
+      "Mash the avocado with the lemon juice, salt and pepper, then spread it thickly over the toast.",
+      "Scatter the crumbled feta over the avocado and lift the poached eggs out with a slotted spoon, draining well.",
+      "Top each toast with an egg, then finish with chilli flakes and chopped coriander."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 365,
+      "protein_g": 17,
+      "carbs_g": 24,
+      "fat_g": 23,
+      "fibre_g": 7,
+      "sugar_g": 3
+    },
+    "marco_note": "Your favourite — I know. Don't skip the chilli flakes; that little kick is the whole point.",
+    "image": null
+  },
+  {
+    "id": "protein-french-toast",
+    "title": "Protein French Toast",
+    "section": "breakfast",
+    "meal_type": [
+      "breakfast"
+    ],
+    "tags": [
+      "high-protein",
+      "quick",
+      "vegetarian"
+    ],
+    "servings": 2,
+    "prep_minutes": 8,
+    "cook_minutes": 10,
+    "summary": "Thick slices of bread soaked in a vanilla protein custard and pan-fried until caramelised at the edges.",
+    "ingredients": [
+      {
+        "qty": "4",
+        "unit": "",
+        "item": "slices day-old wholegrain bread"
+      },
+      {
+        "qty": "3",
+        "unit": "",
+        "item": "large eggs"
+      },
+      {
+        "qty": "120",
+        "unit": "ml",
+        "item": "low-fat milk"
+      },
+      {
+        "qty": "30",
+        "unit": "g",
+        "item": "vanilla whey protein powder"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "vanilla extract"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "ground cinnamon"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "coconut oil, for the pan"
+      },
+      {
+        "qty": "150",
+        "unit": "g",
+        "item": "fresh strawberries, sliced"
+      },
+      {
+        "qty": "2",
+        "unit": "tsp",
+        "item": "maple syrup"
+      }
+    ],
+    "instructions": [
+      "Whisk the eggs, milk, protein powder, vanilla and cinnamon together in a wide bowl until completely smooth.",
+      "Soak each slice of bread in the custard for about 30 seconds per side so it absorbs the mixture without falling apart.",
+      "Heat a non-stick pan over medium heat and add the coconut oil.",
+      "Fry the soaked slices for 2 to 3 minutes per side until golden brown and set through.",
+      "Plate two slices per person and top with sliced strawberries.",
+      "Finish with a light drizzle of maple syrup."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 398,
+      "protein_g": 31,
+      "carbs_g": 42,
+      "fat_g": 13,
+      "fibre_g": 5,
+      "sugar_g": 16
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "greek-yoghurt-berry-bowl",
+    "title": "Greek Yoghurt Berry Bowl",
+    "section": "breakfast",
+    "meal_type": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "high-protein",
+      "quick",
+      "vegetarian",
+      "gluten-free"
+    ],
+    "servings": 2,
+    "prep_minutes": 7,
+    "cook_minutes": 0,
+    "summary": "Cool, thick Greek yoghurt layered with juicy berries, toasted nuts and a whisper of honey for a five-minute powerhouse.",
+    "ingredients": [
+      {
+        "qty": "400",
+        "unit": "g",
+        "item": "double-thick plain Greek yoghurt"
+      },
+      {
+        "qty": "200",
+        "unit": "g",
+        "item": "mixed berries"
+      },
+      {
+        "qty": "30",
+        "unit": "g",
+        "item": "raw almonds, roughly chopped"
+      },
+      {
+        "qty": "20",
+        "unit": "g",
+        "item": "pumpkin seeds"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "rolled oats"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "honey"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "chia seeds"
+      },
+      {
+        "qty": "0.5",
+        "unit": "tsp",
+        "item": "ground cinnamon"
+      }
+    ],
+    "instructions": [
+      "Toast the almonds, pumpkin seeds and oats in a dry pan over medium heat for 3 to 4 minutes until fragrant, then let them cool.",
+      "Spoon the Greek yoghurt into two bowls and dust with the cinnamon.",
+      "Scatter the mixed berries generously over the yoghurt.",
+      "Top with the toasted nut and oat mixture and sprinkle over the chia seeds.",
+      "Finish each bowl with a thin drizzle of honey just before serving."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 358,
+      "protein_g": 22,
+      "carbs_g": 30,
+      "fat_g": 17,
+      "fibre_g": 7,
+      "sugar_g": 21
+    },
+    "marco_note": "When you don't have the energy to cook, make this and don't feel guilty about it. You're allowed easy mornings.",
+    "image": null
+  },
+  {
+    "id": "veggie-egg-muffins",
+    "title": "Veggie Egg Muffins",
+    "section": "breakfast",
+    "meal_type": [
+      "breakfast"
+    ],
+    "tags": [
+      "high-protein",
+      "make-ahead",
+      "gluten-free",
+      "vegetarian"
+    ],
+    "servings": 2,
+    "prep_minutes": 12,
+    "cook_minutes": 22,
+    "summary": "Fluffy baked egg cups loaded with peppers, spinach and cheese that keep beautifully for grab-and-go mornings.",
+    "ingredients": [
+      {
+        "qty": "6",
+        "unit": "",
+        "item": "large eggs"
+      },
+      {
+        "qty": "60",
+        "unit": "ml",
+        "item": "low-fat milk"
+      },
+      {
+        "qty": "60",
+        "unit": "g",
+        "item": "baby spinach, finely chopped"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "red pepper, finely diced"
+      },
+      {
+        "qty": "4",
+        "unit": "",
+        "item": "cherry tomatoes, quartered"
+      },
+      {
+        "qty": "3",
+        "unit": "",
+        "item": "spring onions, sliced"
+      },
+      {
+        "qty": "50",
+        "unit": "g",
+        "item": "reduced-fat cheddar, grated"
+      },
+      {
+        "qty": "0.5",
+        "unit": "tsp",
+        "item": "dried oregano"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "salt and black pepper"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "olive oil, for greasing"
+      }
+    ],
+    "instructions": [
+      "Preheat the oven to 180 degrees Celsius and lightly grease six holes of a muffin tin with the olive oil.",
+      "Whisk the eggs with the milk, oregano, salt and pepper until evenly combined.",
+      "Divide the spinach, red pepper, cherry tomatoes and spring onions between the muffin holes.",
+      "Pour the egg mixture over the vegetables, filling each hole about three-quarters full.",
+      "Scatter the grated cheddar over the top of each muffin.",
+      "Bake for 20 to 22 minutes until the muffins are puffed, set and lightly golden.",
+      "Let them cool for 5 minutes before lifting out; serve three per person or refrigerate for up to four days."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 322,
+      "protein_g": 27,
+      "carbs_g": 8,
+      "fat_g": 20,
+      "fibre_g": 2,
+      "sugar_g": 5
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "sweet-potato-hash",
+    "title": "Sweet Potato Breakfast Hash",
+    "section": "breakfast",
+    "meal_type": [
+      "breakfast"
+    ],
+    "tags": [
+      "high-protein",
+      "gluten-free",
+      "vegetarian"
+    ],
+    "servings": 2,
+    "prep_minutes": 12,
+    "cook_minutes": 20,
+    "summary": "Crispy-edged sweet potato cubes tumbled with peppers and spinach, then topped with eggs cooked right in the pan.",
+    "ingredients": [
+      {
+        "qty": "400",
+        "unit": "g",
+        "item": "sweet potato, peeled and diced small"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "red onion, diced"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "yellow pepper, diced"
+      },
+      {
+        "qty": "80",
+        "unit": "g",
+        "item": "baby spinach"
+      },
+      {
+        "qty": "4",
+        "unit": "",
+        "item": "large eggs"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "qty": "0.5",
+        "unit": "tsp",
+        "item": "ground cumin"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "salt and black pepper"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "fresh parsley, chopped"
+      }
+    ],
+    "instructions": [
+      "Heat the olive oil in a large non-stick pan over medium heat and add the sweet potato.",
+      "Cook for 10 to 12 minutes, stirring occasionally, until the cubes are tender and crisp at the edges.",
+      "Add the red onion and yellow pepper and cook for another 4 minutes until softened.",
+      "Stir through the smoked paprika, cumin, salt and pepper, then fold in the spinach until just wilted.",
+      "Make four small wells in the hash and crack an egg into each one.",
+      "Cover the pan and cook for 4 to 5 minutes until the egg whites are set but the yolks stay soft.",
+      "Scatter with chopped parsley and serve straight from the pan."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 408,
+      "protein_g": 19,
+      "carbs_g": 44,
+      "fat_g": 18,
+      "fibre_g": 8,
+      "sugar_g": 12
+    },
+    "marco_note": "Sunday mornings, one pan, no rush. This is the one I want to learn so I can make it for you.",
+    "image": null
+  },
+  {
+    "id": "overnight-oats-berries",
+    "title": "Overnight Oats with Berries",
+    "section": "breakfast",
+    "meal_type": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "high-protein",
+      "make-ahead",
+      "vegetarian"
+    ],
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 0,
+    "summary": "Oats, chia and yoghurt soaked overnight into a thick, spoonable breakfast that is ready the moment you wake up.",
+    "ingredients": [
+      {
+        "qty": "100",
+        "unit": "g",
+        "item": "rolled oats"
+      },
+      {
+        "qty": "200",
+        "unit": "g",
+        "item": "plain Greek yoghurt"
+      },
+      {
+        "qty": "250",
+        "unit": "ml",
+        "item": "low-fat milk"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "chia seeds"
+      },
+      {
+        "qty": "30",
+        "unit": "g",
+        "item": "vanilla whey protein powder"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "honey"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "vanilla extract"
+      },
+      {
+        "qty": "150",
+        "unit": "g",
+        "item": "mixed berries"
+      },
+      {
+        "qty": "20",
+        "unit": "g",
+        "item": "flaked almonds"
+      }
+    ],
+    "instructions": [
+      "Whisk the milk with the protein powder, honey and vanilla until the powder is fully dissolved.",
+      "Stir in the oats, Greek yoghurt and chia seeds until everything is evenly combined.",
+      "Divide the mixture between two jars or containers and seal with lids.",
+      "Refrigerate overnight, or for at least 6 hours, so the oats and chia soften and thicken.",
+      "In the morning, give each jar a good stir and loosen with a splash of milk if needed.",
+      "Top with the mixed berries and flaked almonds just before eating."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 445,
+      "protein_g": 30,
+      "carbs_g": 52,
+      "fat_g": 14,
+      "fibre_g": 9,
+      "sugar_g": 22
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "spinach-feta-shakshuka",
+    "title": "Spinach & Feta Shakshuka",
+    "section": "breakfast",
+    "meal_type": [
+      "breakfast"
+    ],
+    "tags": [
+      "high-protein",
+      "gluten-free",
+      "vegetarian"
+    ],
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 20,
+    "summary": "Eggs gently poached in a garlicky green tomato sauce with wilted spinach and pockets of melting feta.",
+    "ingredients": [
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "onion, finely chopped"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "garlic cloves, minced"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "ground cumin"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "qty": "400",
+        "unit": "g",
+        "item": "tin chopped tomatoes"
+      },
+      {
+        "qty": "150",
+        "unit": "g",
+        "item": "baby spinach"
+      },
+      {
+        "qty": "4",
+        "unit": "",
+        "item": "large eggs"
+      },
+      {
+        "qty": "70",
+        "unit": "g",
+        "item": "feta cheese, crumbled"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "fresh parsley, chopped"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "salt and black pepper"
+      }
+    ],
+    "instructions": [
+      "Heat the olive oil in a deep frying pan over medium heat and soften the onion for 4 to 5 minutes.",
+      "Add the garlic, cumin and smoked paprika and stir for 1 minute until fragrant.",
+      "Pour in the chopped tomatoes, season with salt and pepper, and simmer for 8 minutes until thickened.",
+      "Fold the spinach through the sauce in handfuls until it wilts down.",
+      "Make four wells in the sauce, crack an egg into each, and scatter the crumbled feta around them.",
+      "Cover the pan and cook for 5 to 6 minutes until the whites are set and the yolks remain runny.",
+      "Finish with chopped parsley and serve straight from the pan."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 372,
+      "protein_g": 25,
+      "carbs_g": 18,
+      "fat_g": 23,
+      "fibre_g": 5,
+      "sugar_g": 10
+    },
+    "marco_note": "Best eaten straight from the pan with two forks. I'll bring the bread, you bring the appetite.",
+    "image": null
+  },
+  {
+    "id": "biltong-cheese-omelette",
+    "title": "Biltong & Cheese Omelette",
+    "section": "breakfast",
+    "meal_type": [
+      "breakfast"
+    ],
+    "tags": [
+      "high-protein",
+      "quick",
+      "gluten-free",
+      "low-carb"
+    ],
+    "servings": 2,
+    "prep_minutes": 8,
+    "cook_minutes": 8,
+    "summary": "A soft, golden omelette folded around savoury biltong shavings and melted cheddar for a proudly South African start.",
+    "ingredients": [
+      {
+        "qty": "5",
+        "unit": "",
+        "item": "large eggs"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "low-fat milk"
+      },
+      {
+        "qty": "50",
+        "unit": "g",
+        "item": "biltong, thinly sliced or shaved"
+      },
+      {
+        "qty": "50",
+        "unit": "g",
+        "item": "reduced-fat cheddar, grated"
+      },
+      {
+        "qty": "4",
+        "unit": "",
+        "item": "cherry tomatoes, halved"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "spring onions, sliced"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "butter"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "black pepper"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "fresh chives, chopped"
+      }
+    ],
+    "instructions": [
+      "Whisk the eggs with the milk and black pepper until light and slightly frothy.",
+      "Melt the butter in a non-stick pan over medium-low heat and swirl to coat the base.",
+      "Pour in the egg mixture and let it set for a minute, then gently draw the edges in so uncooked egg flows underneath.",
+      "When the omelette is almost set, scatter the biltong, cheddar, cherry tomatoes and spring onions over one half.",
+      "Fold the empty half over the filling and cook for another minute until the cheese melts.",
+      "Slide onto a board, cut in two and finish with chopped chives."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 388,
+      "protein_g": 36,
+      "carbs_g": 5,
+      "fat_g": 25,
+      "fibre_g": 1,
+      "sugar_g": 3
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "skinny-chicken-mayo",
+    "title": "Skinny Chicken Mayo on Seed Loaf",
+    "section": "lunch",
+    "meal_type": [
+      "lunch"
+    ],
+    "tags": [
+      "high-protein",
+      "quick",
+      "meal-prep"
+    ],
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 0,
+    "summary": "A lighter take on the lunchbox classic, with creamy Greek yoghurt standing in for most of the mayo on toasted seed loaf.",
+    "ingredients": [
+      {
+        "qty": "240",
+        "unit": "g",
+        "item": "cooked chicken breast, shredded"
+      },
+      {
+        "qty": "60",
+        "unit": "g",
+        "item": "plain double-cream Greek yoghurt"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "light mayonnaise"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "Dijon mustard"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "spring onion, finely sliced"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "fresh parsley, chopped"
+      },
+      {
+        "qty": "4",
+        "unit": "slices",
+        "item": "low-GI seed loaf"
+      },
+      {
+        "qty": "40",
+        "unit": "g",
+        "item": "rocket or baby spinach"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "lemon, juiced"
+      }
+    ],
+    "instructions": [
+      "Toast the seed loaf slices until lightly golden and crisp at the edges.",
+      "In a bowl, stir together the Greek yoghurt, light mayonnaise, Dijon mustard and a squeeze of lemon juice.",
+      "Fold in the shredded chicken, spring onion and parsley, then season generously with salt and black pepper.",
+      "Pile a handful of rocket onto two slices of toast.",
+      "Spoon the chicken mixture over the rocket and top with the remaining toast slices.",
+      "Slice each sandwich in half on the diagonal and serve straight away."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 415,
+      "protein_g": 42,
+      "carbs_g": 30,
+      "fat_g": 13,
+      "fibre_g": 6,
+      "sugar_g": 5
+    },
+    "marco_note": "Pack this for a workday and think of me at lunch. The Dijon is non-negotiable.",
+    "image": null
+  },
+  {
+    "id": "quinoa-roast-veg-bowl",
+    "title": "Quinoa & Roast Veg Bowl",
+    "section": "lunch",
+    "meal_type": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "vegetarian",
+      "meal-prep",
+      "gluten-free",
+      "high-protein"
+    ],
+    "servings": 2,
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "summary": "Fluffy quinoa piled with sweet roasted vegetables, chickpeas and a lemony tahini drizzle for a bowl that keeps you full for hours.",
+    "ingredients": [
+      {
+        "qty": "120",
+        "unit": "g",
+        "item": "uncooked quinoa, rinsed"
+      },
+      {
+        "qty": "200",
+        "unit": "g",
+        "item": "butternut, peeled and diced"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "red pepper, sliced"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "courgette, sliced"
+      },
+      {
+        "qty": "240",
+        "unit": "g",
+        "item": "tinned chickpeas, drained"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "ground cumin"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "tahini"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "lemon, juiced"
+      },
+      {
+        "qty": "30",
+        "unit": "g",
+        "item": "baby spinach"
+      }
+    ],
+    "instructions": [
+      "Preheat the oven to 200 degrees Celsius and line a large baking tray.",
+      "Toss the butternut, red pepper, courgette and chickpeas with the olive oil and cumin, then spread on the tray and season.",
+      "Roast for 30 minutes, turning halfway, until the vegetables are tender and caramelised at the edges.",
+      "Meanwhile, simmer the quinoa in 240 ml water for about 15 minutes until the grains are fluffy and the liquid is absorbed.",
+      "Whisk the tahini with the lemon juice and a splash of water until it forms a pourable dressing.",
+      "Divide the quinoa and baby spinach between two bowls, top with the roast vegetables and chickpeas, and drizzle generously with the tahini dressing."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 490,
+      "protein_g": 18,
+      "carbs_g": 66,
+      "fat_g": 17,
+      "fibre_g": 13,
+      "sugar_g": 10
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "tuna-nicoise",
+    "title": "Tuna Niçoise, SA-Style",
+    "section": "lunch",
+    "meal_type": [
+      "lunch"
+    ],
+    "tags": [
+      "high-protein",
+      "salad",
+      "gluten-free"
+    ],
+    "servings": 2,
+    "prep_minutes": 15,
+    "cook_minutes": 15,
+    "summary": "A bright, protein-packed salad of tuna, baby potatoes, green beans and eggs with a punchy mustard vinaigrette.",
+    "ingredients": [
+      {
+        "qty": "200",
+        "unit": "g",
+        "item": "baby potatoes, halved"
+      },
+      {
+        "qty": "150",
+        "unit": "g",
+        "item": "green beans, trimmed"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "large eggs"
+      },
+      {
+        "qty": "200",
+        "unit": "g",
+        "item": "tinned tuna in spring water, drained"
+      },
+      {
+        "qty": "120",
+        "unit": "g",
+        "item": "cherry tomatoes, halved"
+      },
+      {
+        "qty": "60",
+        "unit": "g",
+        "item": "mixed salad leaves"
+      },
+      {
+        "qty": "40",
+        "unit": "g",
+        "item": "black olives, pitted"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "red wine vinegar"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "Dijon mustard"
+      }
+    ],
+    "instructions": [
+      "Boil the baby potatoes in salted water for about 12 minutes until just tender, then drain.",
+      "Add the green beans to a separate pot of boiling water for 3 minutes, then refresh under cold water to keep them crisp and green.",
+      "Lower the eggs into simmering water and cook for 8 minutes, then cool, peel and quarter them.",
+      "Whisk the olive oil, red wine vinegar and Dijon mustard together with a pinch of salt and pepper to make the vinaigrette.",
+      "Arrange the salad leaves, potatoes, green beans, cherry tomatoes and olives across two plates.",
+      "Flake the tuna over the top, add the egg quarters and drizzle everything with the mustard vinaigrette."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 445,
+      "protein_g": 38,
+      "carbs_g": 28,
+      "fat_g": 21,
+      "fibre_g": 6,
+      "sugar_g": 6
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "biltong-avocado-salad",
+    "title": "Biltong & Avocado Salad",
+    "section": "lunch",
+    "meal_type": [
+      "lunch"
+    ],
+    "tags": [
+      "high-protein",
+      "quick",
+      "salad",
+      "gluten-free"
+    ],
+    "servings": 2,
+    "prep_minutes": 15,
+    "cook_minutes": 0,
+    "summary": "A proudly South African salad of lean biltong, creamy avocado and crunchy greens tossed in a simple lemon dressing.",
+    "ingredients": [
+      {
+        "qty": "100",
+        "unit": "g",
+        "item": "lean sliced biltong"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "ripe avocado, sliced"
+      },
+      {
+        "qty": "80",
+        "unit": "g",
+        "item": "baby spinach and rocket mix"
+      },
+      {
+        "qty": "120",
+        "unit": "g",
+        "item": "cherry tomatoes, halved"
+      },
+      {
+        "qty": "1/2",
+        "unit": "",
+        "item": "cucumber, sliced"
+      },
+      {
+        "qty": "30",
+        "unit": "g",
+        "item": "feta cheese, crumbled"
+      },
+      {
+        "qty": "20",
+        "unit": "g",
+        "item": "pumpkin seeds"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "lemon, juiced"
+      }
+    ],
+    "instructions": [
+      "Spread the salad leaves across two plates or a large shared bowl.",
+      "Scatter over the cherry tomatoes and cucumber slices.",
+      "Lay the biltong and avocado slices over the top, then crumble on the feta.",
+      "Toast the pumpkin seeds in a dry pan for a minute until fragrant, then sprinkle over the salad.",
+      "Whisk the olive oil and lemon juice with a little black pepper and drizzle over just before serving."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 380,
+      "protein_g": 27,
+      "carbs_g": 12,
+      "fat_g": 26,
+      "fibre_g": 7,
+      "sugar_g": 5
+    },
+    "marco_note": "Properly South African, just like you. Go easy on the biltong or there will be none left for me.",
+    "image": null
+  },
+  {
+    "id": "lighter-chicken-caesar",
+    "title": "Lighter Chicken Caesar",
+    "section": "lunch",
+    "meal_type": [
+      "lunch"
+    ],
+    "tags": [
+      "high-protein",
+      "salad",
+      "quick"
+    ],
+    "servings": 2,
+    "prep_minutes": 15,
+    "cook_minutes": 12,
+    "summary": "All the comfort of a Caesar salad with a creamy yoghurt dressing that keeps the calories sensible.",
+    "ingredients": [
+      {
+        "qty": "260",
+        "unit": "g",
+        "item": "chicken breast fillets"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "cos lettuce, chopped"
+      },
+      {
+        "qty": "80",
+        "unit": "g",
+        "item": "plain double-cream Greek yoghurt"
+      },
+      {
+        "qty": "20",
+        "unit": "g",
+        "item": "parmesan, finely grated"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "Dijon mustard"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "garlic clove, crushed"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "anchovy fillet, finely chopped"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "lemon, juiced"
+      },
+      {
+        "qty": "40",
+        "unit": "g",
+        "item": "wholewheat croutons"
+      }
+    ],
+    "instructions": [
+      "Season the chicken breasts and rub with the olive oil.",
+      "Cook in a hot griddle pan for about 6 minutes per side until cooked through, then rest for 5 minutes and slice.",
+      "Whisk the Greek yoghurt, parmesan, Dijon mustard, garlic, anchovy and lemon juice into a creamy dressing, loosening with a little water if needed.",
+      "Toss the chopped cos lettuce with most of the dressing until every leaf is lightly coated.",
+      "Divide the lettuce between two plates and top with the sliced chicken.",
+      "Scatter over the croutons, drizzle with the remaining dressing and finish with extra black pepper."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 400,
+      "protein_g": 45,
+      "carbs_g": 16,
+      "fat_g": 17,
+      "fibre_g": 3,
+      "sugar_g": 4
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "mediterranean-couscous-bowl",
+    "title": "Mediterranean Couscous Bowl",
+    "section": "lunch",
+    "meal_type": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "vegetarian",
+      "meal-prep",
+      "quick"
+    ],
+    "servings": 2,
+    "prep_minutes": 15,
+    "cook_minutes": 5,
+    "summary": "Fluffy couscous tossed with crisp salad vegetables, herbs and feta for a fresh bowl that travels brilliantly.",
+    "ingredients": [
+      {
+        "qty": "120",
+        "unit": "g",
+        "item": "wholewheat couscous"
+      },
+      {
+        "qty": "160",
+        "unit": "ml",
+        "item": "boiling vegetable stock"
+      },
+      {
+        "qty": "120",
+        "unit": "g",
+        "item": "cucumber, diced"
+      },
+      {
+        "qty": "120",
+        "unit": "g",
+        "item": "cherry tomatoes, quartered"
+      },
+      {
+        "qty": "60",
+        "unit": "g",
+        "item": "feta cheese, crumbled"
+      },
+      {
+        "qty": "40",
+        "unit": "g",
+        "item": "black olives, sliced"
+      },
+      {
+        "qty": "3",
+        "unit": "tbsp",
+        "item": "fresh mint and parsley, chopped"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "lemon, juiced"
+      },
+      {
+        "qty": "20",
+        "unit": "g",
+        "item": "toasted almonds, chopped"
+      }
+    ],
+    "instructions": [
+      "Place the couscous in a bowl, pour over the boiling stock, cover and leave for 5 minutes.",
+      "Fluff the couscous with a fork until light and separated, then leave to cool slightly.",
+      "Add the cucumber, cherry tomatoes, olives and chopped herbs to the couscous.",
+      "Whisk the olive oil and lemon juice together with a pinch of salt and pepper, then pour over and toss well.",
+      "Divide between two bowls and crumble the feta over the top.",
+      "Finish with a scatter of toasted almonds for crunch."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 470,
+      "protein_g": 15,
+      "carbs_g": 52,
+      "fat_g": 23,
+      "fibre_g": 8,
+      "sugar_g": 6
+    },
+    "marco_note": "Make a double batch on Sunday. Cold from the fridge on a Tuesday it tastes even better, I promise.",
+    "image": null
+  },
+  {
+    "id": "halloumi-beetroot-salad",
+    "title": "Halloumi & Beetroot Salad",
+    "section": "lunch",
+    "meal_type": [
+      "lunch"
+    ],
+    "tags": [
+      "vegetarian",
+      "salad",
+      "gluten-free",
+      "high-protein"
+    ],
+    "servings": 2,
+    "prep_minutes": 15,
+    "cook_minutes": 8,
+    "summary": "Golden pan-fried halloumi over earthy beetroot, peppery leaves and toasted walnuts with a honey-balsamic drizzle.",
+    "ingredients": [
+      {
+        "qty": "180",
+        "unit": "g",
+        "item": "halloumi, sliced"
+      },
+      {
+        "qty": "250",
+        "unit": "g",
+        "item": "cooked beetroot, cubed"
+      },
+      {
+        "qty": "80",
+        "unit": "g",
+        "item": "rocket and watercress mix"
+      },
+      {
+        "qty": "30",
+        "unit": "g",
+        "item": "walnuts, roughly chopped"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "orange, segmented"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "balsamic vinegar"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "honey"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "olive oil"
+      }
+    ],
+    "instructions": [
+      "Pat the halloumi slices dry, then fry in a non-stick pan over medium-high heat for about 2 minutes per side until golden.",
+      "Toast the walnuts in the same pan for a minute until fragrant, then set aside.",
+      "Spread the rocket and watercress over two plates and scatter over the beetroot cubes and orange segments.",
+      "Lay the warm halloumi over the salad and sprinkle with the toasted walnuts.",
+      "Warm the balsamic vinegar and honey together in the pan for a few seconds until slightly syrupy.",
+      "Drizzle the balsamic glaze and olive oil over the salad and serve while the halloumi is still warm."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 455,
+      "protein_g": 22,
+      "carbs_g": 24,
+      "fat_g": 30,
+      "fibre_g": 6,
+      "sugar_g": 19
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "peri-peri-chicken-wrap",
+    "title": "Peri-Peri Chicken Wrap",
+    "section": "lunch",
+    "meal_type": [
+      "lunch"
+    ],
+    "tags": [
+      "high-protein",
+      "quick",
+      "meal-prep"
+    ],
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 12,
+    "summary": "Smoky peri-peri chicken wrapped up with crunchy slaw and a cooling yoghurt drizzle for a fiery handheld lunch.",
+    "ingredients": [
+      {
+        "qty": "260",
+        "unit": "g",
+        "item": "chicken breast fillets, sliced"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "peri-peri sauce"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "wholewheat wraps"
+      },
+      {
+        "qty": "120",
+        "unit": "g",
+        "item": "shredded cabbage and carrot slaw"
+      },
+      {
+        "qty": "60",
+        "unit": "g",
+        "item": "plain double-cream Greek yoghurt"
+      },
+      {
+        "qty": "40",
+        "unit": "g",
+        "item": "baby spinach"
+      },
+      {
+        "qty": "1/2",
+        "unit": "",
+        "item": "red onion, thinly sliced"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "lemon, juiced"
+      }
+    ],
+    "instructions": [
+      "Toss the sliced chicken with the peri-peri sauce and leave to marinate for 10 minutes.",
+      "Heat the olive oil in a pan over medium-high heat and cook the chicken for about 8 minutes until charred at the edges and cooked through.",
+      "Stir the lemon juice into the Greek yoghurt with a pinch of salt to make a cooling drizzle.",
+      "Warm the wraps briefly in a dry pan to make them pliable.",
+      "Layer the baby spinach, slaw and red onion down the centre of each wrap.",
+      "Top with the hot peri-peri chicken, drizzle with the yoghurt sauce, then fold in the sides and roll up tightly."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 425,
+      "protein_g": 40,
+      "carbs_g": 34,
+      "fat_g": 12,
+      "fibre_g": 7,
+      "sugar_g": 7
+    },
+    "marco_note": "Add an extra splash of peri-peri if you are feeling brave. I know you usually are.",
+    "image": null
+  },
+  {
+    "id": "lentil-sweet-potato-soup",
+    "title": "Lentil & Sweet Potato Soup",
+    "section": "lunch",
+    "meal_type": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "vegetarian",
+      "meal-prep",
+      "gluten-free"
+    ],
+    "servings": 2,
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "summary": "A velvety, warming bowl of red lentils and sweet potato spiced with cumin and a hint of chilli.",
+    "ingredients": [
+      {
+        "qty": "120",
+        "unit": "g",
+        "item": "dried red lentils, rinsed"
+      },
+      {
+        "qty": "300",
+        "unit": "g",
+        "item": "sweet potato, peeled and diced"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "onion, chopped"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "ground cumin"
+      },
+      {
+        "qty": "1/2",
+        "unit": "tsp",
+        "item": "chilli flakes"
+      },
+      {
+        "qty": "700",
+        "unit": "ml",
+        "item": "vegetable stock"
+      },
+      {
+        "qty": "60",
+        "unit": "g",
+        "item": "plain double-cream Greek yoghurt"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "fresh coriander, chopped"
+      }
+    ],
+    "instructions": [
+      "Heat the olive oil in a pot and soften the onion over medium heat for about 5 minutes.",
+      "Stir in the garlic, cumin and chilli flakes and cook for another minute until fragrant.",
+      "Add the sweet potato, red lentils and vegetable stock, then bring to a gentle boil.",
+      "Reduce the heat and simmer for 25 minutes until the lentils and sweet potato are completely soft.",
+      "Blend the soup until smooth and creamy, then season to taste with salt and pepper.",
+      "Ladle into bowls, swirl through a spoonful of Greek yoghurt and scatter with fresh coriander."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 410,
+      "protein_g": 20,
+      "carbs_g": 62,
+      "fat_g": 10,
+      "fibre_g": 12,
+      "sugar_g": 12
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "smoked-chicken-sandwich",
+    "title": "Open-Face Smoked Chicken Sandwich",
+    "section": "lunch",
+    "meal_type": [
+      "lunch"
+    ],
+    "tags": [
+      "high-protein",
+      "quick"
+    ],
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 0,
+    "summary": "Smoky chicken layered over whipped ricotta and rye with crisp cucumber and fresh dill for an elegant open sandwich.",
+    "ingredients": [
+      {
+        "qty": "200",
+        "unit": "g",
+        "item": "smoked chicken breast, sliced"
+      },
+      {
+        "qty": "100",
+        "unit": "g",
+        "item": "smooth ricotta"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "lemon zest"
+      },
+      {
+        "qty": "2",
+        "unit": "slices",
+        "item": "dark rye bread"
+      },
+      {
+        "qty": "1/2",
+        "unit": "",
+        "item": "cucumber, thinly sliced"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "fresh dill, chopped"
+      },
+      {
+        "qty": "20",
+        "unit": "g",
+        "item": "rocket"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "olive oil"
+      }
+    ],
+    "instructions": [
+      "Whip the ricotta with the lemon zest and a pinch of salt until light and spreadable.",
+      "Spread the lemon ricotta thickly over the slices of dark rye bread.",
+      "Layer the rocket and cucumber slices over the ricotta.",
+      "Drape the smoked chicken slices on top, folding them loosely for height.",
+      "Scatter with fresh dill, drizzle with olive oil and finish with black pepper before serving."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 345,
+      "protein_g": 33,
+      "carbs_g": 22,
+      "fat_g": 13,
+      "fibre_g": 4,
+      "sugar_g": 3
+    },
+    "marco_note": "Slow morning together? Make these and we can eat them in the sun.",
+    "image": null
+  },
+  {
+    "id": "garlic-lemon-hake",
+    "title": "Garlic-Lemon Hake with Greens",
+    "section": "dinner",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "high-protein",
+      "seafood",
+      "quick",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 20,
+    "summary": "Flaky pan-seared hake brightened with garlic, lemon and a tumble of buttery wilted greens.",
+    "ingredients": [
+      {
+        "qty": "600",
+        "unit": "g",
+        "item": "hake fillets, skin off"
+      },
+      {
+        "qty": "3",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "lemon, half juiced and half cut into wedges"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "20",
+        "unit": "g",
+        "item": "butter"
+      },
+      {
+        "qty": "200",
+        "unit": "g",
+        "item": "baby spinach"
+      },
+      {
+        "qty": "150",
+        "unit": "g",
+        "item": "tenderstem broccoli"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "fresh parsley, chopped"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "black pepper"
+      }
+    ],
+    "instructions": [
+      "Pat the hake fillets dry with paper towel and season both sides with salt and pepper.",
+      "Heat 1 tablespoon of olive oil in a large non-stick pan over medium-high heat and sear the hake for 3 to 4 minutes per side until golden and just cooked through, then lift onto a warm plate.",
+      "Lower the heat to medium, add the remaining oil and the butter, and gently cook the crushed garlic for about 1 minute until fragrant but not browned.",
+      "Add the tenderstem broccoli with a splash of water, cover and steam for 3 minutes, then stir in the spinach until just wilted.",
+      "Squeeze in the lemon juice, season the greens and scatter over the parsley.",
+      "Return the hake to the pan to warm through for a minute, then serve with lemon wedges on the side."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 290,
+      "protein_g": 34,
+      "carbs_g": 6,
+      "fat_g": 14,
+      "fibre_g": 3,
+      "sugar_g": 2
+    },
+    "marco_note": "This was the first proper meal I ever cooked for you, [HER NAME] - still the one I reach for when I want to see you smile.",
+    "image": null
+  },
+  {
+    "id": "peri-peri-chicken-roast-veg",
+    "title": "Peri-Peri Chicken with Roasted Veg",
+    "section": "dinner",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "high-protein",
+      "one-pan",
+      "gluten-free",
+      "spicy"
+    ],
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 35,
+    "summary": "Smoky, fiery peri-peri chicken roasted alongside sweet peppers and red onion for a proper South African favourite.",
+    "ingredients": [
+      {
+        "qty": "800",
+        "unit": "g",
+        "item": "chicken breast fillets"
+      },
+      {
+        "qty": "3",
+        "unit": "tbsp",
+        "item": "peri-peri sauce"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "3",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "lemon, juiced"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "red peppers, sliced"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "red onions, cut into wedges"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "courgette, sliced"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "black pepper"
+      }
+    ],
+    "instructions": [
+      "Preheat the oven to 200 degrees Celsius and whisk together the peri-peri sauce, half the olive oil, garlic, smoked paprika and lemon juice.",
+      "Toss the chicken breasts in the marinade and leave to sit for 10 minutes while you prepare the vegetables.",
+      "Spread the peppers, onions and courgette over a large roasting tray, drizzle with the remaining oil and season with salt and pepper.",
+      "Nestle the marinated chicken among the vegetables and pour over any leftover marinade.",
+      "Roast for 30 to 35 minutes until the chicken is cooked through and the vegetables are tender and slightly charred at the edges.",
+      "Rest the chicken for 5 minutes, then slice and serve over the roasted veg."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 380,
+      "protein_g": 46,
+      "carbs_g": 14,
+      "fat_g": 15,
+      "fibre_g": 4,
+      "sugar_g": 8
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "lean-beef-stir-fry",
+    "title": "Lean Beef Stir-Fry with Rice",
+    "section": "dinner",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "high-protein",
+      "quick",
+      "one-pan"
+    ],
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 15,
+    "summary": "Fast, glossy beef strips and crunchy vegetables in a savoury soy-ginger sauce over fluffy rice.",
+    "ingredients": [
+      {
+        "qty": "500",
+        "unit": "g",
+        "item": "lean beef rump, thinly sliced"
+      },
+      {
+        "qty": "200",
+        "unit": "g",
+        "item": "basmati rice"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "soy sauce"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "oyster sauce"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "fresh ginger, grated"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "red pepper, sliced"
+      },
+      {
+        "qty": "150",
+        "unit": "g",
+        "item": "mangetout"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "carrot, cut into matchsticks"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "sunflower oil"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "spring onions, sliced"
+      }
+    ],
+    "instructions": [
+      "Cook the basmati rice according to the packet instructions, then cover and keep warm.",
+      "Whisk together the soy sauce, oyster sauce, ginger and garlic to make a quick stir-fry sauce.",
+      "Heat 1 tablespoon of oil in a wok over high heat and stir-fry the beef in two batches for about 2 minutes each until just browned, then set aside.",
+      "Add the remaining oil and stir-fry the carrot, red pepper and mangetout for 3 to 4 minutes until crisp-tender.",
+      "Return the beef to the wok, pour over the sauce and toss for 1 to 2 minutes until everything is coated and glossy.",
+      "Scatter with spring onions and serve immediately over the warm rice."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 430,
+      "protein_g": 35,
+      "carbs_g": 46,
+      "fat_g": 12,
+      "fibre_g": 3,
+      "sugar_g": 5
+    },
+    "marco_note": "Slice the beef while it is half-frozen, [HER NAME] - it gives you those neat thin strips you always want.",
+    "image": null
+  },
+  {
+    "id": "lean-lamb-curry",
+    "title": "Lean Lamb Curry",
+    "section": "dinner",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "high-protein",
+      "curry",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 90,
+    "summary": "Slow-simmered lean lamb in a fragrant, lightly spiced tomato curry that gets better with every minute.",
+    "ingredients": [
+      {
+        "qty": "600",
+        "unit": "g",
+        "item": "lean lamb leg, cubed and trimmed"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "onions, finely chopped"
+      },
+      {
+        "qty": "3",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "fresh ginger, grated"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "mild curry powder"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "ground cumin"
+      },
+      {
+        "qty": "400",
+        "unit": "g",
+        "item": "tinned chopped tomatoes"
+      },
+      {
+        "qty": "300",
+        "unit": "ml",
+        "item": "beef or lamb stock"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "potato, cubed"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "sunflower oil"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "fresh coriander, chopped"
+      }
+    ],
+    "instructions": [
+      "Heat the oil in a heavy pot and brown the lamb cubes in batches over medium-high heat, then set aside.",
+      "Lower the heat, add the onions and cook gently for 8 to 10 minutes until soft and golden.",
+      "Stir in the garlic, ginger, curry powder and cumin and cook for 1 minute until fragrant.",
+      "Return the lamb to the pot, add the tomatoes and stock, season with salt and bring to a gentle simmer.",
+      "Cover and simmer slowly for 1 hour, then add the cubed potato and cook uncovered for a further 25 to 30 minutes until the lamb is tender and the sauce has thickened.",
+      "Scatter over the fresh coriander and serve with rice or a small portion of roti."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 410,
+      "protein_g": 36,
+      "carbs_g": 20,
+      "fat_g": 21,
+      "fibre_g": 4,
+      "sugar_g": 7
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "stuffed-butternut-mince",
+    "title": "Stuffed Butternut with Mince",
+    "section": "dinner",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "high-protein",
+      "gluten-free",
+      "comfort-food"
+    ],
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 50,
+    "summary": "Sweet roasted butternut halves loaded with a savoury herbed beef mince and a light cheese crust.",
+    "ingredients": [
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "butternut squash, halved and seeded"
+      },
+      {
+        "qty": "500",
+        "unit": "g",
+        "item": "lean beef mince"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "onion, finely chopped"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "400",
+        "unit": "g",
+        "item": "tinned chopped tomatoes"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "dried oregano"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "qty": "60",
+        "unit": "g",
+        "item": "grated mozzarella"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "black pepper"
+      }
+    ],
+    "instructions": [
+      "Preheat the oven to 200 degrees Celsius, brush the cut sides of the butternut with olive oil and season, then roast cut-side down for 30 to 35 minutes until tender.",
+      "Meanwhile, heat the remaining oil in a pan and cook the onion for 5 minutes until soft.",
+      "Add the garlic and beef mince and brown well, breaking up any lumps with a wooden spoon.",
+      "Stir in the tomatoes, oregano and smoked paprika, season with salt and pepper, and simmer for 12 to 15 minutes until thick.",
+      "Scoop a little flesh from the centre of each butternut half to make room, stir it into the mince, then spoon the mixture into the hollows.",
+      "Top with grated mozzarella and return to the oven for 10 minutes until melted and bubbling."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 400,
+      "protein_g": 33,
+      "carbs_g": 32,
+      "fat_g": 16,
+      "fibre_g": 7,
+      "sugar_g": 12
+    },
+    "marco_note": "I know butternut is your comfort food - here it is dressed up enough for a proper dinner.",
+    "image": null
+  },
+  {
+    "id": "chicken-tagine",
+    "title": "Chicken Tagine",
+    "section": "dinner",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "high-protein",
+      "one-pan",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 45,
+    "summary": "A warmly spiced North African chicken stew with apricots, chickpeas and a gentle hum of cinnamon.",
+    "ingredients": [
+      {
+        "qty": "700",
+        "unit": "g",
+        "item": "skinless chicken thigh fillets"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "onion, sliced"
+      },
+      {
+        "qty": "3",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "ground cumin"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "ground coriander"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "ground cinnamon"
+      },
+      {
+        "qty": "80",
+        "unit": "g",
+        "item": "dried apricots, halved"
+      },
+      {
+        "qty": "400",
+        "unit": "g",
+        "item": "tinned chickpeas, drained"
+      },
+      {
+        "qty": "400",
+        "unit": "ml",
+        "item": "chicken stock"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "fresh coriander, chopped"
+      }
+    ],
+    "instructions": [
+      "Heat the olive oil in a wide heavy pot and brown the chicken thighs on both sides, then set them aside.",
+      "Add the sliced onion and cook for 6 to 8 minutes until soft and golden.",
+      "Stir in the garlic, cumin, ground coriander and cinnamon and cook for 1 minute until fragrant.",
+      "Return the chicken to the pot with the apricots, chickpeas and stock, season with salt and bring to a simmer.",
+      "Cover and simmer gently for 30 minutes, then uncover and cook for a further 10 minutes until the sauce thickens slightly.",
+      "Scatter with fresh coriander and serve with couscous or steamed vegetables."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 420,
+      "protein_g": 40,
+      "carbs_g": 28,
+      "fat_g": 17,
+      "fibre_g": 6,
+      "sugar_g": 13
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "salmon-roast-veg",
+    "title": "Salmon with Roast Veg",
+    "section": "dinner",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "high-protein",
+      "seafood",
+      "one-pan",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "summary": "Tender oven-baked salmon fillets with caramelised root vegetables and a squeeze of fresh lemon.",
+    "ingredients": [
+      {
+        "qty": "4",
+        "unit": "",
+        "item": "salmon fillets, about 150g each"
+      },
+      {
+        "qty": "400",
+        "unit": "g",
+        "item": "baby potatoes, halved"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "carrots, cut into batons"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "red onion, cut into wedges"
+      },
+      {
+        "qty": "150",
+        "unit": "g",
+        "item": "cherry tomatoes"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "dried thyme"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "lemon, half juiced and half sliced"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "black pepper"
+      }
+    ],
+    "instructions": [
+      "Preheat the oven to 200 degrees Celsius and toss the potatoes, carrots and red onion with half the olive oil, thyme, salt and pepper on a large tray.",
+      "Roast the vegetables for 20 minutes until they begin to soften and colour.",
+      "Add the cherry tomatoes to the tray and nestle the salmon fillets among the vegetables.",
+      "Drizzle the salmon with the remaining oil and lemon juice, season lightly and top each fillet with a lemon slice.",
+      "Return the tray to the oven for 10 to 12 minutes until the salmon is just cooked through and flakes easily.",
+      "Rest for a couple of minutes, then serve straight from the tray."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 460,
+      "protein_g": 36,
+      "carbs_g": 26,
+      "fat_g": 24,
+      "fibre_g": 5,
+      "sugar_g": 6
+    },
+    "marco_note": "Pull the salmon out the second it flakes, [HER NAME] - I would rather it slightly underdone than dry.",
+    "image": null
+  },
+  {
+    "id": "lean-spaghetti-bolognese",
+    "title": "Lean Spaghetti Bolognese",
+    "section": "dinner",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "high-protein",
+      "comfort-food"
+    ],
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 40,
+    "summary": "A lighter take on the classic, with lean mince, hidden vegetables and a rich slow-cooked tomato sauce.",
+    "ingredients": [
+      {
+        "qty": "500",
+        "unit": "g",
+        "item": "lean beef mince"
+      },
+      {
+        "qty": "300",
+        "unit": "g",
+        "item": "wholewheat spaghetti"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "onion, finely chopped"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "carrots, finely grated"
+      },
+      {
+        "qty": "3",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "800",
+        "unit": "g",
+        "item": "tinned chopped tomatoes"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "tomato paste"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "dried oregano"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "30",
+        "unit": "g",
+        "item": "grated parmesan"
+      }
+    ],
+    "instructions": [
+      "Heat the olive oil in a large pot and cook the onion and grated carrot for 6 to 8 minutes until softened.",
+      "Add the garlic and beef mince and brown well, breaking up the meat with a wooden spoon.",
+      "Stir in the tomato paste and cook for 1 minute, then add the chopped tomatoes, oregano and salt.",
+      "Simmer the sauce gently uncovered for 25 to 30 minutes until rich and thickened, stirring occasionally.",
+      "Meanwhile, cook the wholewheat spaghetti in salted water according to the packet instructions, then drain.",
+      "Toss the spaghetti through the sauce and serve topped with grated parmesan."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 470,
+      "protein_g": 35,
+      "carbs_g": 58,
+      "fat_g": 13,
+      "fibre_g": 9,
+      "sugar_g": 11
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "thai-green-chicken-curry",
+    "title": "Thai Green Chicken Curry",
+    "section": "dinner",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "high-protein",
+      "curry",
+      "gluten-free",
+      "quick"
+    ],
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 25,
+    "summary": "Fragrant green curry with tender chicken, crisp vegetables and a creamy lime-scented coconut sauce.",
+    "ingredients": [
+      {
+        "qty": "600",
+        "unit": "g",
+        "item": "chicken breast fillets, sliced"
+      },
+      {
+        "qty": "3",
+        "unit": "tbsp",
+        "item": "Thai green curry paste"
+      },
+      {
+        "qty": "400",
+        "unit": "ml",
+        "item": "light coconut milk"
+      },
+      {
+        "qty": "150",
+        "unit": "g",
+        "item": "green beans, trimmed"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "red pepper, sliced"
+      },
+      {
+        "qty": "100",
+        "unit": "g",
+        "item": "baby corn, halved"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "fish sauce"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "lime, juiced"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "sunflower oil"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "brown sugar"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "fresh basil, torn"
+      }
+    ],
+    "instructions": [
+      "Heat the oil in a wok or large pan and fry the green curry paste for 1 minute until aromatic.",
+      "Add the sliced chicken and stir-fry for 4 to 5 minutes until it is sealed all over.",
+      "Pour in the coconut milk and bring to a gentle simmer.",
+      "Add the green beans, red pepper and baby corn and simmer for 8 to 10 minutes until the chicken is cooked through and the vegetables are tender.",
+      "Stir in the fish sauce, lime juice and brown sugar, then taste and adjust the balance.",
+      "Scatter with torn basil and serve with steamed jasmine rice."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 390,
+      "protein_g": 39,
+      "carbs_g": 12,
+      "fat_g": 20,
+      "fibre_g": 3,
+      "sugar_g": 6
+    },
+    "marco_note": "Add the lime right at the end, [HER NAME] - that little kick of fresh is the whole point.",
+    "image": null
+  },
+  {
+    "id": "baked-fish-mango-salsa",
+    "title": "Baked Fish with Mango Salsa",
+    "section": "dinner",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "high-protein",
+      "seafood",
+      "quick",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 15,
+    "summary": "Light baked white fish topped with a vivid, sweet-and-tangy fresh mango salsa.",
+    "ingredients": [
+      {
+        "qty": "600",
+        "unit": "g",
+        "item": "white fish fillets, such as kingklip or hake"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "ripe mango, finely diced"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "red pepper, finely diced"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "small red onion, finely chopped"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "lime, juiced"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "red chilli, finely chopped"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "fresh coriander, chopped"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "ground cumin"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "salt"
+      }
+    ],
+    "instructions": [
+      "Preheat the oven to 200 degrees Celsius and line a baking tray with baking paper.",
+      "Pat the fish fillets dry, place on the tray, brush with olive oil and season with cumin and salt.",
+      "Bake for 12 to 15 minutes until the fish is opaque and flakes easily.",
+      "While the fish bakes, gently combine the mango, red pepper, red onion, chilli and coriander in a bowl.",
+      "Dress the salsa with the lime juice and a pinch of salt, then taste and adjust.",
+      "Spoon the mango salsa generously over the baked fish and serve at once."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 250,
+      "protein_g": 31,
+      "carbs_g": 14,
+      "fat_g": 7,
+      "fibre_g": 2,
+      "sugar_g": 10
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "honey-mustard-chicken-thighs",
+    "title": "Honey-Mustard Chicken Thighs",
+    "section": "dinner",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "high-protein",
+      "one-pan",
+      "gluten-free"
+    ],
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 35,
+    "summary": "Sticky, golden chicken thighs glazed in a sweet and tangy honey-mustard sauce.",
+    "ingredients": [
+      {
+        "qty": "8",
+        "unit": "",
+        "item": "skinless chicken thigh fillets"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "wholegrain mustard"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "Dijon mustard"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "honey"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "lemon juice"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "dried thyme"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "salt"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "black pepper"
+      }
+    ],
+    "instructions": [
+      "Preheat the oven to 200 degrees Celsius and whisk together the wholegrain mustard, Dijon mustard, honey, garlic, lemon juice and thyme.",
+      "Season the chicken thighs with salt and pepper and toss them in the honey-mustard glaze.",
+      "Heat the olive oil in an ovenproof pan over medium-high heat and sear the thighs for 2 minutes per side until golden.",
+      "Pour over any remaining glaze and transfer the pan to the oven.",
+      "Bake for 22 to 25 minutes, spooning the sauce over the chicken halfway through, until cooked through and sticky.",
+      "Rest for a few minutes, then serve with the pan juices and a green salad or steamed veg."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 360,
+      "protein_g": 41,
+      "carbs_g": 11,
+      "fat_g": 16,
+      "fibre_g": 1,
+      "sugar_g": 9
+    },
+    "marco_note": "Do not skip resting these, [HER NAME] - a few minutes and they stay as juicy as you deserve.",
+    "image": null
+  },
+  {
+    "id": "veggie-tofu-stir-fry",
+    "title": "Veggie Stir-Fry with Tofu",
+    "section": "dinner",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "high-protein",
+      "vegetarian",
+      "quick",
+      "one-pan"
+    ],
+    "servings": 4,
+    "prep_minutes": 20,
+    "cook_minutes": 15,
+    "summary": "Crisp golden tofu and a rainbow of vegetables tossed in a savoury sesame-soy sauce.",
+    "ingredients": [
+      {
+        "qty": "400",
+        "unit": "g",
+        "item": "firm tofu, cubed"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "soy sauce"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "cornflour"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "red pepper, sliced"
+      },
+      {
+        "qty": "150",
+        "unit": "g",
+        "item": "tenderstem broccoli"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "carrot, cut into matchsticks"
+      },
+      {
+        "qty": "100",
+        "unit": "g",
+        "item": "mangetout"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "fresh ginger, grated"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "garlic cloves, crushed"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "sunflower oil"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "sesame oil"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "sesame seeds"
+      }
+    ],
+    "instructions": [
+      "Press the tofu between paper towels to remove excess moisture, then toss the cubes with the cornflour and 1 tablespoon of the soy sauce.",
+      "Heat the sunflower oil in a wok over high heat and fry the tofu for 6 to 8 minutes, turning, until crisp and golden, then set aside.",
+      "Add the carrot and broccoli to the wok and stir-fry for 3 minutes.",
+      "Add the red pepper, mangetout, ginger and garlic and stir-fry for a further 2 to 3 minutes until crisp-tender.",
+      "Return the tofu to the wok, add the remaining soy sauce and the sesame oil, and toss everything together for 1 minute.",
+      "Scatter with sesame seeds and serve hot, on its own or with rice or noodles."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 280,
+      "protein_g": 18,
+      "carbs_g": 14,
+      "fat_g": 18,
+      "fibre_g": 5,
+      "sugar_g": 5
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "berry-protein-smoothie",
+    "title": "Berry Protein Smoothie",
+    "section": "snacks_smoothies",
+    "meal_type": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "high-protein",
+      "quick",
+      "smoothie",
+      "no-cook",
+      "gluten-free"
+    ],
+    "servings": 1,
+    "prep_minutes": 5,
+    "cook_minutes": 0,
+    "summary": "A bright, tangy berry smoothie that drinks like a treat but lands a full hit of protein for after training.",
+    "ingredients": [
+      {
+        "qty": "150",
+        "unit": "g",
+        "item": "frozen mixed berries"
+      },
+      {
+        "qty": "1",
+        "unit": "scoop",
+        "item": "vanilla whey protein"
+      },
+      {
+        "qty": "200",
+        "unit": "ml",
+        "item": "unsweetened almond milk"
+      },
+      {
+        "qty": "100",
+        "unit": "g",
+        "item": "plain double-cream Greek yoghurt"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "chia seeds"
+      },
+      {
+        "qty": "3-4",
+        "unit": "",
+        "item": "ice cubes"
+      }
+    ],
+    "instructions": [
+      "Add the almond milk and Greek yoghurt to the blender first so the blades catch easily.",
+      "Tip in the frozen berries, protein powder, chia seeds and ice cubes.",
+      "Blend on high for 45 to 60 seconds until completely smooth and no berry skins remain.",
+      "Pour into a tall glass and drink straight away while it is still icy."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 320,
+      "protein_g": 36,
+      "carbs_g": 26,
+      "fat_g": 8,
+      "fibre_g": 7,
+      "sugar_g": 16
+    },
+    "marco_note": "Your post-gym one. I know it by heart now.",
+    "image": null
+  },
+  {
+    "id": "banana-peanut-butter-smoothie",
+    "title": "Banana Peanut Butter Smoothie",
+    "section": "snacks_smoothies",
+    "meal_type": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "high-protein",
+      "quick",
+      "smoothie",
+      "no-cook"
+    ],
+    "servings": 1,
+    "prep_minutes": 5,
+    "cook_minutes": 0,
+    "summary": "Creamy banana and peanut butter blended into a smoothie that tastes like dessert but keeps you full for hours.",
+    "ingredients": [
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "ripe banana, frozen in chunks"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "smooth peanut butter, no added sugar"
+      },
+      {
+        "qty": "1",
+        "unit": "scoop",
+        "item": "vanilla whey protein"
+      },
+      {
+        "qty": "200",
+        "unit": "ml",
+        "item": "low-fat milk"
+      },
+      {
+        "qty": "100",
+        "unit": "g",
+        "item": "plain Greek yoghurt"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "ground cinnamon"
+      }
+    ],
+    "instructions": [
+      "Pour the milk into the blender, then add the yoghurt and peanut butter.",
+      "Add the frozen banana chunks, protein powder and a pinch of cinnamon.",
+      "Blend on high for about 1 minute until thick and creamy with no banana lumps.",
+      "Taste and add a splash more milk if you want it thinner, then serve immediately."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 410,
+      "protein_g": 38,
+      "carbs_g": 38,
+      "fat_g": 12,
+      "fibre_g": 4,
+      "sugar_g": 26
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "rooibos-iced-protein-latte",
+    "title": "Rooibos Iced Protein Latte",
+    "section": "snacks_smoothies",
+    "meal_type": [
+      "snack"
+    ],
+    "tags": [
+      "high-protein",
+      "quick",
+      "no-cook",
+      "make-ahead"
+    ],
+    "servings": 1,
+    "prep_minutes": 5,
+    "cook_minutes": 0,
+    "summary": "A cool, naturally caffeine-free rooibos latte over ice, gently sweet and quietly packed with protein.",
+    "ingredients": [
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "rooibos tea bags"
+      },
+      {
+        "qty": "200",
+        "unit": "ml",
+        "item": "boiling water"
+      },
+      {
+        "qty": "150",
+        "unit": "ml",
+        "item": "cold low-fat milk"
+      },
+      {
+        "qty": "1",
+        "unit": "scoop",
+        "item": "vanilla whey protein"
+      },
+      {
+        "qty": "0.5",
+        "unit": "tsp",
+        "item": "honey"
+      },
+      {
+        "qty": "5-6",
+        "unit": "",
+        "item": "ice cubes"
+      }
+    ],
+    "instructions": [
+      "Steep the rooibos tea bags in the boiling water for 5 minutes to get a strong brew, then remove them.",
+      "Stir the honey into the hot tea until dissolved, then leave the tea to cool to room temperature.",
+      "Whisk the protein powder into the cold milk in a separate glass until fully smooth.",
+      "Fill a tall glass with ice, pour over the cooled rooibos, then top with the protein milk.",
+      "Stir gently and drink straight away."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 200,
+      "protein_g": 30,
+      "carbs_g": 14,
+      "fat_g": 3,
+      "fibre_g": 0,
+      "sugar_g": 13
+    },
+    "marco_note": "Made this for you on the stoep that hot Saturday. You said it tasted like home.",
+    "image": null
+  },
+  {
+    "id": "cottage-cheese-tomato-rye",
+    "title": "Cottage Cheese & Tomato on Rye",
+    "section": "snacks_smoothies",
+    "meal_type": [
+      "snack"
+    ],
+    "tags": [
+      "high-protein",
+      "quick",
+      "no-cook",
+      "vegetarian"
+    ],
+    "servings": 1,
+    "prep_minutes": 5,
+    "cook_minutes": 0,
+    "summary": "An open rye slice piled with creamy cottage cheese and fresh tomato, the kind of honest savoury snack that actually fills you.",
+    "ingredients": [
+      {
+        "qty": "1",
+        "unit": "slice",
+        "item": "dense rye bread"
+      },
+      {
+        "qty": "100",
+        "unit": "g",
+        "item": "low-fat cottage cheese"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "ripe tomato, sliced"
+      },
+      {
+        "qty": "2-3",
+        "unit": "",
+        "item": "fresh basil leaves"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "salt and black pepper"
+      },
+      {
+        "qty": "0.5",
+        "unit": "tsp",
+        "item": "extra-virgin olive oil"
+      }
+    ],
+    "instructions": [
+      "Lightly toast the rye bread if you prefer it crisp, otherwise leave it as is.",
+      "Spread the cottage cheese evenly over the slice, right to the edges.",
+      "Lay the tomato slices on top and tear over the basil leaves.",
+      "Season with salt and pepper, drizzle with the olive oil and eat right away before the bread softens."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 210,
+      "protein_g": 18,
+      "carbs_g": 22,
+      "fat_g": 6,
+      "fibre_g": 4,
+      "sugar_g": 5
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "greek-yoghurt-energy-bites",
+    "title": "Greek Yoghurt Energy Bites",
+    "section": "snacks_smoothies",
+    "meal_type": [
+      "snack"
+    ],
+    "tags": [
+      "high-protein",
+      "make-ahead",
+      "no-cook",
+      "vegetarian"
+    ],
+    "servings": 1,
+    "prep_minutes": 10,
+    "cook_minutes": 15,
+    "summary": "No-bake oat and yoghurt bites rolled small and chilled firm, perfect for a handbag snack that holds its protein.",
+    "ingredients": [
+      {
+        "qty": "40",
+        "unit": "g",
+        "item": "rolled oats"
+      },
+      {
+        "qty": "60",
+        "unit": "g",
+        "item": "thick plain Greek yoghurt"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "smooth peanut butter"
+      },
+      {
+        "qty": "0.5",
+        "unit": "scoop",
+        "item": "vanilla whey protein"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "honey"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "dark chocolate chips"
+      }
+    ],
+    "instructions": [
+      "Stir the Greek yoghurt, peanut butter and honey together in a bowl until smooth.",
+      "Mix in the oats and protein powder until you have a thick, mouldable dough; add a few extra oats if it feels sticky.",
+      "Fold through the chocolate chips, then roll the mixture into 4 to 5 small balls.",
+      "Place the bites on a plate and chill in the fridge for at least 15 minutes to firm up.",
+      "Keep them in a sealed container in the fridge and eat within three days."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 380,
+      "protein_g": 24,
+      "carbs_g": 42,
+      "fat_g": 13,
+      "fibre_g": 5,
+      "sugar_g": 16
+    },
+    "marco_note": "Roll these on a Sunday and you will thank yourself all week. Hide a few from me.",
+    "image": null
+  },
+  {
+    "id": "roasted-chickpea-snack",
+    "title": "Roasted Chickpea Snack",
+    "section": "snacks_smoothies",
+    "meal_type": [
+      "snack"
+    ],
+    "tags": [
+      "high-protein",
+      "make-ahead",
+      "vegetarian",
+      "gluten-free"
+    ],
+    "servings": 1,
+    "prep_minutes": 5,
+    "cook_minutes": 30,
+    "summary": "Crunchy oven-roasted chickpeas with a warm spice rub, a savoury snack that satisfies a crisp craving without the guilt.",
+    "ingredients": [
+      {
+        "qty": "120",
+        "unit": "g",
+        "item": "cooked chickpeas, drained"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "0.5",
+        "unit": "tsp",
+        "item": "smoked paprika"
+      },
+      {
+        "qty": "0.25",
+        "unit": "tsp",
+        "item": "ground cumin"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "garlic powder"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "salt"
+      }
+    ],
+    "instructions": [
+      "Preheat the oven to 200 degrees Celsius and line a small baking tray with paper.",
+      "Pat the chickpeas thoroughly dry with a clean cloth so they crisp rather than steam.",
+      "Toss the dry chickpeas with the olive oil, then sprinkle over the paprika, cumin, garlic powder and salt.",
+      "Spread them in a single layer and roast for 25 to 30 minutes, shaking the tray halfway through.",
+      "Let them cool fully on the tray, where they will crisp further, before eating or storing in a jar."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 220,
+      "protein_g": 11,
+      "carbs_g": 28,
+      "fat_g": 7,
+      "fibre_g": 8,
+      "sugar_g": 4
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "apple-almond-butter",
+    "title": "Apple Slices with Almond Butter",
+    "section": "snacks_smoothies",
+    "meal_type": [
+      "snack"
+    ],
+    "tags": [
+      "quick",
+      "no-cook",
+      "vegetarian",
+      "gluten-free"
+    ],
+    "servings": 1,
+    "prep_minutes": 5,
+    "cook_minutes": 0,
+    "summary": "Crisp apple slices with a smear of almond butter and a dusting of cinnamon, the simplest sweet-and-creamy pick-me-up.",
+    "ingredients": [
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "crisp apple"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "almond butter, no added sugar"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "ground cinnamon"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "chia seeds"
+      }
+    ],
+    "instructions": [
+      "Core the apple and cut it into roughly eight even slices.",
+      "Arrange the slices on a plate and dot or spread the almond butter over them.",
+      "Dust with cinnamon and scatter over the chia seeds for a little crunch.",
+      "Eat soon after slicing so the apple stays crisp and white."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 230,
+      "protein_g": 6,
+      "carbs_g": 30,
+      "fat_g": 11,
+      "fibre_g": 7,
+      "sugar_g": 20
+    },
+    "marco_note": "The snack you reach for when you are pretending not to want chocolate. I see you.",
+    "image": null
+  },
+  {
+    "id": "egg-biltong-snack-plate",
+    "title": "Boiled Egg & Biltong Snack Plate",
+    "section": "snacks_smoothies",
+    "meal_type": [
+      "snack"
+    ],
+    "tags": [
+      "high-protein",
+      "quick",
+      "gluten-free"
+    ],
+    "servings": 1,
+    "prep_minutes": 5,
+    "cook_minutes": 10,
+    "summary": "A protein-dense little plate of boiled egg, lean biltong and crunchy veg, properly South African and properly satisfying.",
+    "ingredients": [
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "eggs"
+      },
+      {
+        "qty": "30",
+        "unit": "g",
+        "item": "lean beef biltong, sliced"
+      },
+      {
+        "qty": "6",
+        "unit": "",
+        "item": "cherry tomatoes"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "small cucumber, sliced"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "salt and black pepper"
+      }
+    ],
+    "instructions": [
+      "Bring a small pot of water to the boil and gently lower in the eggs.",
+      "Boil for 9 to 10 minutes for firm yolks, then transfer the eggs straight into cold water.",
+      "Peel the cooled eggs and cut them in half.",
+      "Arrange the eggs, biltong slices, cherry tomatoes and cucumber on a plate.",
+      "Season the eggs with a little salt and pepper and enjoy."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 280,
+      "protein_g": 32,
+      "carbs_g": 8,
+      "fat_g": 13,
+      "fibre_g": 2,
+      "sugar_g": 5
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "homemade-trail-mix",
+    "title": "Homemade Trail Mix",
+    "section": "snacks_smoothies",
+    "meal_type": [
+      "snack"
+    ],
+    "tags": [
+      "make-ahead",
+      "no-cook",
+      "vegetarian",
+      "gluten-free"
+    ],
+    "servings": 1,
+    "prep_minutes": 5,
+    "cook_minutes": 0,
+    "summary": "A balanced handful of nuts, seeds and a little dried fruit and chocolate, portioned so it stays a snack and not a meal.",
+    "ingredients": [
+      {
+        "qty": "15",
+        "unit": "g",
+        "item": "raw almonds"
+      },
+      {
+        "qty": "15",
+        "unit": "g",
+        "item": "cashews"
+      },
+      {
+        "qty": "10",
+        "unit": "g",
+        "item": "pumpkin seeds"
+      },
+      {
+        "qty": "15",
+        "unit": "g",
+        "item": "raisins"
+      },
+      {
+        "qty": "10",
+        "unit": "g",
+        "item": "dark chocolate chunks"
+      }
+    ],
+    "instructions": [
+      "Measure each ingredient rather than pouring by eye, since nuts add up fast.",
+      "Tip everything into a small bowl and toss to combine.",
+      "Eat one portion now, or divide the mix into small zip bags for grab-and-go snacks during the week.",
+      "Store any extra in an airtight jar away from heat to keep the nuts fresh."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 330,
+      "protein_g": 9,
+      "carbs_g": 26,
+      "fat_g": 22,
+      "fibre_g": 4,
+      "sugar_g": 16
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "chocolate-banana-smoothie",
+    "title": "Chocolate-Banana Smoothie",
+    "section": "snacks_smoothies",
+    "meal_type": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "high-protein",
+      "quick",
+      "smoothie",
+      "no-cook"
+    ],
+    "servings": 1,
+    "prep_minutes": 5,
+    "cook_minutes": 0,
+    "summary": "A rich chocolate and banana smoothie that feels like a milkshake while quietly hitting your protein target.",
+    "ingredients": [
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "ripe banana, frozen in chunks"
+      },
+      {
+        "qty": "1",
+        "unit": "scoop",
+        "item": "chocolate whey protein"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "unsweetened cocoa powder"
+      },
+      {
+        "qty": "250",
+        "unit": "ml",
+        "item": "unsweetened almond milk"
+      },
+      {
+        "qty": "100",
+        "unit": "g",
+        "item": "plain Greek yoghurt"
+      },
+      {
+        "qty": "4-5",
+        "unit": "",
+        "item": "ice cubes"
+      }
+    ],
+    "instructions": [
+      "Pour the almond milk into the blender and add the Greek yoghurt.",
+      "Add the frozen banana, chocolate protein, cocoa powder and ice cubes.",
+      "Blend on high for about 1 minute until thick, dark and completely smooth.",
+      "Pour into a glass and drink straight away while it is cold and frothy."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 340,
+      "protein_g": 37,
+      "carbs_g": 34,
+      "fat_g": 7,
+      "fibre_g": 6,
+      "sugar_g": 20
+    },
+    "marco_note": "For the evenings a sweet craving hits — this handles it. Have it on the couch, feet on my lap, [HER NAME].",
+    "image": null
+  },
+  {
+    "id": "lighter-malva-pudding",
+    "title": "Lighter Malva Pudding",
+    "section": "treats_desserts",
+    "meal_type": [
+      "dessert"
+    ],
+    "tags": [
+      "lighter",
+      "vegetarian",
+      "south-african",
+      "make-ahead"
+    ],
+    "servings": 6,
+    "prep_minutes": 15,
+    "cook_minutes": 35,
+    "summary": "A warm, sticky South African classic lightened up just enough that you can savour it without a second thought.",
+    "ingredients": [
+      {
+        "qty": "150",
+        "unit": "g",
+        "item": "cake flour"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "bicarbonate of soda"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "large egg"
+      },
+      {
+        "qty": "80",
+        "unit": "g",
+        "item": "apricot jam"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "apple cider vinegar"
+      },
+      {
+        "qty": "200",
+        "unit": "ml",
+        "item": "low-fat milk"
+      },
+      {
+        "qty": "30",
+        "unit": "g",
+        "item": "butter"
+      },
+      {
+        "qty": "40",
+        "unit": "g",
+        "item": "brown sugar"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "salt"
+      },
+      {
+        "qty": "250",
+        "unit": "ml",
+        "item": "low-fat milk, for the sauce"
+      },
+      {
+        "qty": "30",
+        "unit": "g",
+        "item": "butter, for the sauce"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "honey, for the sauce"
+      }
+    ],
+    "instructions": [
+      "Preheat the oven to 180 degrees Celsius and lightly grease a medium ovenproof dish.",
+      "Whisk the egg and brown sugar together until pale, then beat in the apricot jam, melted butter and vinegar.",
+      "Sift the cake flour, bicarbonate of soda and salt into the bowl, add the milk and fold gently into a smooth batter.",
+      "Pour into the dish and bake for 30 to 35 minutes, until risen, springy and golden brown.",
+      "While it bakes, warm the sauce milk, butter and honey in a small pot until the butter melts, stirring to combine.",
+      "Pierce the hot pudding all over with a skewer and slowly pour the warm sauce over so it soaks right through.",
+      "Rest for 10 minutes to let the sauce settle, then serve warm in small portions."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 245,
+      "protein_g": 5,
+      "carbs_g": 38,
+      "fat_g": 8,
+      "fibre_g": 1,
+      "sugar_g": 24
+    },
+    "marco_note": "Malva pudding means home. Make it when you're missing it, or missing me. Save me the corner piece.",
+    "image": null
+  },
+  {
+    "id": "lighter-milk-tart",
+    "title": "Lighter Milk Tart (No-Bake)",
+    "section": "treats_desserts",
+    "meal_type": [
+      "dessert"
+    ],
+    "tags": [
+      "lighter",
+      "vegetarian",
+      "south-african",
+      "no-bake",
+      "make-ahead"
+    ],
+    "servings": 6,
+    "prep_minutes": 20,
+    "cook_minutes": 10,
+    "summary": "Silky cinnamon-dusted melktert set in a crisp biscuit base, with all the comfort and less of the heaviness.",
+    "ingredients": [
+      {
+        "qty": "120",
+        "unit": "g",
+        "item": "digestive biscuits"
+      },
+      {
+        "qty": "40",
+        "unit": "g",
+        "item": "butter, melted"
+      },
+      {
+        "qty": "600",
+        "unit": "ml",
+        "item": "low-fat milk"
+      },
+      {
+        "qty": "3",
+        "unit": "tbsp",
+        "item": "cornflour"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "large eggs"
+      },
+      {
+        "qty": "50",
+        "unit": "g",
+        "item": "caster sugar"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "vanilla extract"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "salt"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "ground cinnamon, for dusting"
+      }
+    ],
+    "instructions": [
+      "Blitz the biscuits to fine crumbs, stir through the melted butter and press firmly into a 22 cm tart tin or dish.",
+      "Chill the base in the fridge while you make the filling.",
+      "Whisk the cornflour, sugar, eggs, salt and a splash of the milk into a smooth paste in a bowl.",
+      "Heat the remaining milk in a pot until steaming, then pour it slowly onto the egg mixture, whisking constantly.",
+      "Return everything to the pot and cook over medium heat, stirring, for 5 to 8 minutes until thick and glossy.",
+      "Off the heat, stir in the vanilla, then pour the custard over the chilled base and smooth the top.",
+      "Dust generously with cinnamon and refrigerate for at least 3 hours, until firmly set.",
+      "Slice into neat wedges and serve cold."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 230,
+      "protein_g": 8,
+      "carbs_g": 32,
+      "fat_g": 8,
+      "fibre_g": 1,
+      "sugar_g": 18
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "chocolate-avocado-mousse",
+    "title": "Dark Chocolate Avocado Mousse",
+    "section": "treats_desserts",
+    "meal_type": [
+      "dessert"
+    ],
+    "tags": [
+      "lighter",
+      "vegetarian",
+      "no-bake",
+      "gluten-free"
+    ],
+    "servings": 6,
+    "prep_minutes": 15,
+    "cook_minutes": 0,
+    "summary": "An impossibly smooth dark chocolate mousse that hides good fats and fibre behind a deep cocoa richness.",
+    "ingredients": [
+      {
+        "qty": "3",
+        "unit": "",
+        "item": "ripe avocados"
+      },
+      {
+        "qty": "45",
+        "unit": "g",
+        "item": "cocoa powder"
+      },
+      {
+        "qty": "80",
+        "unit": "ml",
+        "item": "honey"
+      },
+      {
+        "qty": "60",
+        "unit": "ml",
+        "item": "low-fat milk"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "vanilla extract"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "salt"
+      },
+      {
+        "qty": "50",
+        "unit": "g",
+        "item": "dark chocolate, melted"
+      },
+      {
+        "qty": "100",
+        "unit": "g",
+        "item": "fresh raspberries, to serve"
+      }
+    ],
+    "instructions": [
+      "Scoop the avocado flesh into a blender or food processor and add the cocoa powder, honey, milk, vanilla and salt.",
+      "Blend until completely smooth, stopping to scrape down the sides so no green flecks remain.",
+      "Pour in the melted dark chocolate and blend again until the mousse is glossy and uniform.",
+      "Taste and adjust with a little more honey if you prefer it sweeter.",
+      "Spoon into six small glasses or ramekins and smooth the tops.",
+      "Chill for at least 1 hour to firm up and let the flavour deepen.",
+      "Top each with fresh raspberries just before serving."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 235,
+      "protein_g": 4,
+      "carbs_g": 26,
+      "fat_g": 14,
+      "fibre_g": 7,
+      "sugar_g": 17
+    },
+    "marco_note": "I know it sounds wrong, but trust me, trust the avocado. You'll never guess unless I tell you.",
+    "image": null
+  },
+  {
+    "id": "banana-nice-cream",
+    "title": "Banana Nice Cream",
+    "section": "treats_desserts",
+    "meal_type": [
+      "dessert"
+    ],
+    "tags": [
+      "lighter",
+      "vegetarian",
+      "no-bake",
+      "gluten-free",
+      "make-ahead"
+    ],
+    "servings": 6,
+    "prep_minutes": 10,
+    "cook_minutes": 0,
+    "summary": "Soft-serve style ice cream made from nothing but frozen bananas, whipped up creamy in minutes.",
+    "ingredients": [
+      {
+        "qty": "6",
+        "unit": "",
+        "item": "ripe bananas, sliced and frozen"
+      },
+      {
+        "qty": "60",
+        "unit": "ml",
+        "item": "low-fat milk"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "vanilla extract"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "smooth peanut butter"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "salt"
+      },
+      {
+        "qty": "20",
+        "unit": "g",
+        "item": "dark chocolate, shaved, to serve"
+      }
+    ],
+    "instructions": [
+      "Freeze the banana slices in a single layer for at least 4 hours, or overnight, until solid.",
+      "Tip the frozen bananas into a food processor with the vanilla, peanut butter and salt.",
+      "Blitz in bursts, scraping down the sides, until the mixture turns crumbly.",
+      "Add the milk a splash at a time and keep blending until thick, smooth and soft-serve in texture.",
+      "Serve straight away for a soft scoop, or freeze for 1 hour for a firmer set.",
+      "Spoon into bowls and finish with shaved dark chocolate."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 130,
+      "protein_g": 3,
+      "carbs_g": 27,
+      "fat_g": 2,
+      "fibre_g": 3,
+      "sugar_g": 16
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "berry-yoghurt-parfait",
+    "title": "Berry Yoghurt Parfait",
+    "section": "treats_desserts",
+    "meal_type": [
+      "dessert"
+    ],
+    "tags": [
+      "lighter",
+      "vegetarian",
+      "no-bake",
+      "high-protein"
+    ],
+    "servings": 6,
+    "prep_minutes": 15,
+    "cook_minutes": 0,
+    "summary": "Layers of thick vanilla yoghurt, tart berries and toasted oats for a dessert that feels indulgent but loves you back.",
+    "ingredients": [
+      {
+        "qty": "600",
+        "unit": "g",
+        "item": "plain double-cream yoghurt or thick Greek yoghurt"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "honey"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "vanilla extract"
+      },
+      {
+        "qty": "300",
+        "unit": "g",
+        "item": "mixed fresh berries"
+      },
+      {
+        "qty": "120",
+        "unit": "g",
+        "item": "rolled oats"
+      },
+      {
+        "qty": "20",
+        "unit": "g",
+        "item": "flaked almonds"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "honey, for the oats"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "ground cinnamon"
+      }
+    ],
+    "instructions": [
+      "Toast the rolled oats and flaked almonds in a dry pan over medium heat until fragrant and lightly golden.",
+      "Drizzle in the honey for the oats and the cinnamon, toss to coat, then tip onto a plate to cool and crisp.",
+      "Stir the honey and vanilla through the yoghurt until smooth.",
+      "Set aside a few berries for the top and lightly crush the rest with a fork.",
+      "Layer yoghurt, crushed berries and toasted oats into six glasses, repeating until each glass is full.",
+      "Finish with the reserved whole berries and a sprinkle of the oat mixture.",
+      "Serve straight away, or chill for up to an hour so the layers stay distinct."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 220,
+      "protein_g": 9,
+      "carbs_g": 26,
+      "fat_g": 9,
+      "fibre_g": 3,
+      "sugar_g": 15
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "peanut-butter-protein-bars",
+    "title": "Peanut Butter Protein Bars",
+    "section": "treats_desserts",
+    "meal_type": [
+      "snack",
+      "dessert"
+    ],
+    "tags": [
+      "lighter",
+      "vegetarian",
+      "no-bake",
+      "high-protein",
+      "make-ahead"
+    ],
+    "servings": 6,
+    "prep_minutes": 15,
+    "cook_minutes": 0,
+    "summary": "Chewy no-bake peanut butter bars that hit a sweet craving while quietly stacking up protein.",
+    "ingredients": [
+      {
+        "qty": "150",
+        "unit": "g",
+        "item": "smooth peanut butter"
+      },
+      {
+        "qty": "60",
+        "unit": "g",
+        "item": "vanilla or chocolate protein powder"
+      },
+      {
+        "qty": "80",
+        "unit": "g",
+        "item": "rolled oats"
+      },
+      {
+        "qty": "3",
+        "unit": "tbsp",
+        "item": "honey"
+      },
+      {
+        "qty": "60",
+        "unit": "ml",
+        "item": "low-fat milk"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "vanilla extract"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "salt"
+      },
+      {
+        "qty": "40",
+        "unit": "g",
+        "item": "dark chocolate, melted"
+      }
+    ],
+    "instructions": [
+      "Line a small loaf tin or square dish with baking paper.",
+      "Stir the peanut butter, honey and vanilla together in a bowl until smooth and glossy.",
+      "Mix in the protein powder, oats and salt, adding the milk a little at a time until a stiff, mouldable dough forms.",
+      "Press the dough firmly and evenly into the lined tin.",
+      "Drizzle the melted dark chocolate over the top and spread it into a thin layer.",
+      "Chill in the fridge for at least 2 hours, until firm.",
+      "Lift out and cut into six bars, storing any leftovers in an airtight container in the fridge."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 290,
+      "protein_g": 14,
+      "carbs_g": 26,
+      "fat_g": 15,
+      "fibre_g": 3,
+      "sugar_g": 14
+    },
+    "marco_note": "Made these so you'd stop stealing bites of mine. Pop one in your gym bag and think of me.",
+    "image": null
+  },
+  {
+    "id": "baked-cinnamon-apples",
+    "title": "Baked Cinnamon Apples",
+    "section": "treats_desserts",
+    "meal_type": [
+      "dessert"
+    ],
+    "tags": [
+      "lighter",
+      "vegetarian",
+      "gluten-free"
+    ],
+    "servings": 6,
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "summary": "Tender baked apples spilling warm cinnamon-oat filling, a cosy dessert that fills the kitchen with the smell of autumn.",
+    "ingredients": [
+      {
+        "qty": "6",
+        "unit": "",
+        "item": "firm apples"
+      },
+      {
+        "qty": "60",
+        "unit": "g",
+        "item": "rolled oats"
+      },
+      {
+        "qty": "2",
+        "unit": "tsp",
+        "item": "ground cinnamon"
+      },
+      {
+        "qty": "30",
+        "unit": "g",
+        "item": "chopped pecans"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "honey"
+      },
+      {
+        "qty": "20",
+        "unit": "g",
+        "item": "butter, softened"
+      },
+      {
+        "qty": "30",
+        "unit": "g",
+        "item": "raisins"
+      },
+      {
+        "qty": "100",
+        "unit": "ml",
+        "item": "water"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "salt"
+      }
+    ],
+    "instructions": [
+      "Preheat the oven to 180 degrees Celsius.",
+      "Core each apple from the top without cutting through the base, hollowing out a generous cavity.",
+      "Stir the oats, cinnamon, pecans, honey, butter, raisins and salt together into a crumbly filling.",
+      "Pack the filling into each apple, mounding it slightly over the top.",
+      "Stand the apples upright in a baking dish and pour the water around them to keep them moist.",
+      "Bake for 25 to 30 minutes, until the apples are soft when pierced and the filling is golden.",
+      "Spoon over the syrupy juices from the dish and serve warm."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 195,
+      "protein_g": 2,
+      "carbs_g": 35,
+      "fat_g": 6,
+      "fibre_g": 5,
+      "sugar_g": 25
+    },
+    "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "coconut-date-truffles",
+    "title": "Coconut & Date Truffles",
+    "section": "treats_desserts",
+    "meal_type": [
+      "snack",
+      "dessert"
+    ],
+    "tags": [
+      "lighter",
+      "vegetarian",
+      "no-bake",
+      "gluten-free",
+      "make-ahead"
+    ],
+    "servings": 6,
+    "prep_minutes": 15,
+    "cook_minutes": 0,
+    "summary": "Naturally sweet bite-sized truffles rolled in coconut, ready whenever a small something is called for.",
+    "ingredients": [
+      {
+        "qty": "200",
+        "unit": "g",
+        "item": "pitted Medjool dates"
+      },
+      {
+        "qty": "60",
+        "unit": "g",
+        "item": "rolled oats"
+      },
+      {
+        "qty": "40",
+        "unit": "g",
+        "item": "desiccated coconut"
+      },
+      {
+        "qty": "20",
+        "unit": "g",
+        "item": "cocoa powder"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "smooth almond butter"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "vanilla extract"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "salt"
+      },
+      {
+        "qty": "20",
+        "unit": "g",
+        "item": "desiccated coconut, for rolling"
+      }
+    ],
+    "instructions": [
+      "If the dates are firm, soak them in warm water for 10 minutes, then drain well.",
+      "Blitz the oats in a food processor until they form a coarse flour.",
+      "Add the dates, coconut, cocoa powder, almond butter, vanilla and salt, and process until the mixture clumps together.",
+      "If it feels too dry, add a teaspoon of water; if too sticky, add a little more oat flour.",
+      "Roll the mixture into 18 small balls with lightly damp hands.",
+      "Roll each truffle in the extra coconut to coat.",
+      "Chill for 30 minutes to firm up, then store in an airtight container in the fridge."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 185,
+      "protein_g": 3,
+      "carbs_g": 30,
+      "fat_g": 7,
+      "fibre_g": 5,
+      "sugar_g": 21
+    },
+    "marco_note": "Three little bites with your tea, exactly the kind of treat I'd hand you with a kiss. Don't eat them all at once, [HER NAME].",
+    "image": null
+  }
+]
