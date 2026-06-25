@@ -93,7 +93,7 @@
       "fibre_g": 3,
       "sugar_g": 14
     },
-    "marco_note": "Don't skip the bay leaves on top, [HER NAME] - they make the whole kitchen smell like home.",
+    "marco_note": "Don't skip the bay leaves on top, Möhrike - they make the whole kitchen smell like home.",
     "image": null
   },
   {
@@ -567,7 +567,7 @@
       "fibre_g": 12,
       "sugar_g": 13
     },
-    "marco_note": null,
+    "marco_note": "You go quiet and happy around a good potjie, so this one's for you, Möhrike. Low and slow, don't rush it — the best evenings with you work the same way.",
     "image": null
   },
   {
@@ -1598,7 +1598,7 @@
       "fibre_g": 1,
       "sugar_g": 3
     },
-    "marco_note": null,
+    "marco_note": "Your kind of morning. I've watched you pick the biltong out first, Möhrike — no judgement, just love.",
     "image": null
   },
   {
@@ -2524,7 +2524,7 @@
       "fibre_g": 3,
       "sugar_g": 2
     },
-    "marco_note": "This was the first proper meal I ever cooked for you, [HER NAME] - still the one I reach for when I want to see you smile.",
+    "marco_note": "This was the first proper meal I ever cooked for you, Möhrike - still the one I reach for when I want to see you smile.",
     "image": null
   },
   {
@@ -2709,7 +2709,7 @@
       "fibre_g": 3,
       "sugar_g": 5
     },
-    "marco_note": "Slice the beef while it is half-frozen, [HER NAME] - it gives you those neat thin strips you always want.",
+    "marco_note": "Beef's my department in this kitchen and I take the job seriously. Tell me how you want it, Möhrike.",
     "image": null
   },
   {
@@ -2898,7 +2898,7 @@
       "fibre_g": 7,
       "sugar_g": 12
     },
-    "marco_note": "I know butternut is your comfort food - here it is dressed up enough for a proper dinner.",
+    "marco_note": "You light up over butternut like it's Christmas morning, so I made sure there was a proper one in here for you.",
     "image": null
   },
   {
@@ -3083,7 +3083,7 @@
       "fibre_g": 5,
       "sugar_g": 6
     },
-    "marco_note": "Pull the salmon out the second it flakes, [HER NAME] - I would rather it slightly underdone than dry.",
+    "marco_note": "Pull the salmon out the second it flakes, Möhrike - I would rather it slightly underdone than dry.",
     "image": null
   },
   {
@@ -3267,7 +3267,7 @@
       "fibre_g": 3,
       "sugar_g": 6
     },
-    "marco_note": "Add the lime right at the end, [HER NAME] - that little kick of fresh is the whole point.",
+    "marco_note": "Add the lime right at the end, Möhrike - that little kick of fresh is the whole point.",
     "image": null
   },
   {
@@ -3442,7 +3442,7 @@
       "fibre_g": 1,
       "sugar_g": 9
     },
-    "marco_note": "Do not skip resting these, [HER NAME] - a few minutes and they stay as juicy as you deserve.",
+    "marco_note": "Do not skip resting these, Möhrike - a few minutes and they stay as juicy as you deserve.",
     "image": null
   },
   {
@@ -3541,6 +3541,293 @@
       "sugar_g": 5
     },
     "marco_note": null,
+    "image": null
+  },
+  {
+    "id": "heart-shaped-burgers",
+    "title": "Our Heart-Shaped Burgers",
+    "section": "dinner",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "from-scratch",
+      "comfort",
+      "high-protein",
+      "date-night"
+    ],
+    "servings": 4,
+    "prep_minutes": 30,
+    "cook_minutes": 30,
+    "summary": "Soft homemade brioche-style buns and lean beef patties shaped into hearts — the cook-together one, with a bottle of wine and the patio. The dough also wants 90 minutes to rise.",
+    "ingredients": [
+      {
+        "qty": "250",
+        "unit": "g",
+        "item": "strong white bread flour"
+      },
+      {
+        "qty": "30",
+        "unit": "g",
+        "item": "caster sugar"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "fine salt"
+      },
+      {
+        "qty": "7",
+        "unit": "g",
+        "item": "sachet instant yeast"
+      },
+      {
+        "qty": "120",
+        "unit": "ml",
+        "item": "warm milk"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "large egg, plus 1 yolk for glaze"
+      },
+      {
+        "qty": "30",
+        "unit": "g",
+        "item": "butter, melted"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "sesame seeds (optional)"
+      },
+      {
+        "qty": "500",
+        "unit": "g",
+        "item": "lean beef mince (10% fat)"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "Dijon mustard"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "Worcestershire sauce"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "garlic clove, crushed"
+      },
+      {
+        "qty": "4",
+        "unit": "slices",
+        "item": "mature cheddar"
+      },
+      {
+        "qty": "4",
+        "unit": "leaves",
+        "item": "butter lettuce"
+      },
+      {
+        "qty": "1",
+        "unit": "",
+        "item": "tomato, sliced"
+      },
+      {
+        "qty": "4",
+        "unit": "tbsp",
+        "item": "tomato relish or burger sauce"
+      }
+    ],
+    "instructions": [
+      "Warm the milk to bath-warm and whisk in the yeast with a teaspoon of the sugar; leave 10 minutes until foamy.",
+      "Mix the flour, remaining sugar and salt in a bowl, then add the yeast mixture, whole egg and melted butter and bring together into a soft, slightly sticky dough.",
+      "Knead on a lightly floured surface for 10 minutes until smooth and elastic; cover and rest in a warm spot for an hour until doubled.",
+      "Knock the dough back, divide into 4 balls and shape into slightly flattened rounds on a lined baking tray; cover and rise for another 45 minutes.",
+      "Heat the oven to 200°C. Brush the buns with the egg yolk loosened with a splash of milk, scatter with sesame seeds, and bake for 14 to 16 minutes until deep golden; cool on a rack.",
+      "Mix the mince with the Dijon, Worcestershire, garlic, salt and pepper, then divide into 4 and gently shape into hearts about 1.5 cm thick — handle them lightly.",
+      "Heat a touch of oil in a heavy pan over medium-high and cook the patties for 3 to 4 minutes per side, draping a slice of cheddar over each in the last minute to melt.",
+      "Split the buns, spread with relish, build with lettuce, tomato and the cheesy heart, and take them outside with the wine."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 595,
+      "protein_g": 38,
+      "carbs_g": 52,
+      "fat_g": 24,
+      "fibre_g": 3,
+      "sugar_g": 11
+    },
+    "marco_note": "Remember this? Our one big cook-together. You made everything from scratch on your own — the dough, the buns, all of it — and we shaped the patties into hearts and had a good bottle of wine outside. They flopped a little, I'll admit it. But I wouldn't swap that night for the best burger in the world. This is us trying again, Möhrike. ♥",
+    "image": null
+  },
+  {
+    "id": "marcos-steak",
+    "title": "Marco's Steak",
+    "section": "dinner",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "date-night",
+      "high-protein",
+      "low-carb",
+      "from-marco"
+    ],
+    "servings": 2,
+    "prep_minutes": 10,
+    "cook_minutes": 15,
+    "summary": "Pan-seared ribeye, basted in foaming herb butter, the way I make it for you. The trick is patience — bring the steaks up to room temperature, sear hot, rest properly.",
+    "ingredients": [
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "ribeye steaks (about 300 g each), 2.5 cm thick"
+      },
+      {
+        "qty": "2",
+        "unit": "tbsp",
+        "item": "olive oil"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "flaky sea salt"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "coarse black pepper"
+      },
+      {
+        "qty": "50",
+        "unit": "g",
+        "item": "unsalted butter"
+      },
+      {
+        "qty": "4",
+        "unit": "sprigs",
+        "item": "fresh thyme"
+      },
+      {
+        "qty": "2",
+        "unit": "",
+        "item": "garlic cloves, lightly crushed"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "chopped parsley, to finish"
+      }
+    ],
+    "instructions": [
+      "Take the steaks out of the fridge at least 30 minutes before cooking and pat them very dry with paper towel.",
+      "Season generously on both sides with flaky salt and coarse pepper.",
+      "Heat a heavy pan (cast iron if you have one) over high heat until it just starts to smoke, then add the olive oil.",
+      "Lay the steaks down away from you and sear undisturbed for 2 to 3 minutes per side for medium-rare, depending on thickness.",
+      "Drop in the butter, thyme and crushed garlic, tilt the pan and spoon the foaming butter over the steaks for the last 30 seconds.",
+      "Transfer to a board and rest for at least 5 minutes — this part is non-negotiable.",
+      "Slice against the grain, scatter with parsley and spoon the resting juices over before serving."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 720,
+      "protein_g": 60,
+      "carbs_g": 1,
+      "fat_g": 52,
+      "fibre_g": 0,
+      "sugar_g": 0
+    },
+    "marco_note": "The one thing you actually ask me to cook. So this is mine, made the way you like it. Sit down, pour the wine, let me handle it for once.",
+    "image": null
+  },
+  {
+    "id": "mohrikes-mac-and-cheese",
+    "title": "Möhrike's Mac & Cheese",
+    "section": "dinner",
+    "meal_type": [
+      "dinner"
+    ],
+    "tags": [
+      "comfort",
+      "vegetarian",
+      "from-mohrike"
+    ],
+    "servings": 4,
+    "prep_minutes": 15,
+    "cook_minutes": 30,
+    "summary": "A proper baked mac and cheese — silky cheddar sauce with a hit of Dijon and a crisp panko top. Yours is better, but here's mine for the record.",
+    "ingredients": [
+      {
+        "qty": "300",
+        "unit": "g",
+        "item": "macaroni"
+      },
+      {
+        "qty": "40",
+        "unit": "g",
+        "item": "butter"
+      },
+      {
+        "qty": "40",
+        "unit": "g",
+        "item": "plain flour"
+      },
+      {
+        "qty": "600",
+        "unit": "ml",
+        "item": "whole milk"
+      },
+      {
+        "qty": "1",
+        "unit": "tsp",
+        "item": "Dijon mustard"
+      },
+      {
+        "qty": "200",
+        "unit": "g",
+        "item": "mature cheddar, grated"
+      },
+      {
+        "qty": "50",
+        "unit": "g",
+        "item": "Parmesan, finely grated"
+      },
+      {
+        "qty": "1",
+        "unit": "pinch",
+        "item": "freshly grated nutmeg"
+      },
+      {
+        "qty": "30",
+        "unit": "g",
+        "item": "panko breadcrumbs"
+      },
+      {
+        "qty": "1",
+        "unit": "tbsp",
+        "item": "chopped chives, to serve"
+      }
+    ],
+    "instructions": [
+      "Heat the oven to 200°C and cook the macaroni in well-salted water for 2 minutes less than the packet time; drain.",
+      "Melt the butter in a saucepan over medium heat, whisk in the flour and cook for 1 minute to a pale roux.",
+      "Pour in the milk in stages, whisking after each addition, and simmer until the sauce coats the back of a spoon — about 5 minutes.",
+      "Off the heat, stir in the Dijon, three-quarters of the cheddar and all of the Parmesan until silky; season with salt, pepper and a pinch of nutmeg.",
+      "Fold the pasta through the sauce, then tip into a baking dish.",
+      "Scatter over the remaining cheddar and the panko in an even layer.",
+      "Bake for 20 to 25 minutes until the top is deep golden and the edges are bubbling; rest 5 minutes, scatter with chives, and try not to fight over the corner pieces."
+    ],
+    "nutrition_per_serving": {
+      "kcal": 620,
+      "protein_g": 28,
+      "carbs_g": 65,
+      "fat_g": 26,
+      "fibre_g": 2,
+      "sugar_g": 8
+    },
+    "marco_note": "Yours is better than mine and we both know it. I only put this here so you'd roll your eyes, laugh, and then go make your version instead. Which is the whole point.",
     "image": null
   },
   {
@@ -4187,7 +4474,7 @@
       "fibre_g": 6,
       "sugar_g": 20
     },
-    "marco_note": "For the evenings a sweet craving hits — this handles it. Have it on the couch, feet on my lap, [HER NAME].",
+    "marco_note": "For the evenings a sweet craving hits — this handles it. Have it on the couch, feet on my lap, Möhrike.",
     "image": null
   },
   {
@@ -4286,7 +4573,7 @@
       "fibre_g": 1,
       "sugar_g": 24
     },
-    "marco_note": "Malva pudding means home. Make it when you're missing it, or missing me. Save me the corner piece.",
+    "marco_note": "I give it about four minutes before your sweet tooth finds this page. Have the pudding, Möhrike. Life's short and you deserve it.",
     "image": null
   },
   {
@@ -4844,7 +5131,7 @@
       "fibre_g": 5,
       "sugar_g": 21
     },
-    "marco_note": "Three little bites with your tea, exactly the kind of treat I'd hand you with a kiss. Don't eat them all at once, [HER NAME].",
+    "marco_note": "Three little bites with your tea, exactly the kind of treat I'd hand you with a kiss. Don't eat them all at once, Möhrike.",
     "image": null
   }
 ]
